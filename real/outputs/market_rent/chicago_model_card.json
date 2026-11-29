@@ -1,0 +1,189 @@
+{
+  "created_date": "2026-11-20",
+  "version": "chicago-gb-202610-2191d9f9",
+  "market": "chicago",
+  "pricing_month": "2026-10",
+  "training_cutoff": "2026-10-01",
+  "training_rows": 542952,
+  "features": {
+    "numbers": [
+      "full_baths",
+      "square_feet",
+      "bedrooms",
+      "listing_year",
+      "top_down_address1_count",
+      "year_built",
+      "restaurants_1000m",
+      "dist_downtown_km",
+      "amenity__Washer & Dryer In Home",
+      "n_photos",
+      "amenity__Dishwasher",
+      "half_baths",
+      "n_amenities",
+      "amenity__Washer & Dryer On-Site",
+      "top_down_community_count",
+      "amenity__Elevator",
+      "nearest_cafes_m",
+      "public_transport_500m",
+      "nearest_restaurants_m",
+      "banks_1500m",
+      "nearest_convenience_stores_m",
+      "parks_1500m",
+      "public_transport_1500m",
+      "convenience_stores_1000m",
+      "nearest_parks_m",
+      "atms_1500m",
+      "amenity__Garage or Covered Parking",
+      "nearest_atms_m",
+      "convenience_stores_1500m",
+      "nearest_public_transport_m",
+      "nearest_pharmacies_m",
+      "amenity__Stainless Steel Appliances"
+    ],
+    "strings": [
+      "address_zip",
+      "address_city"
+    ]
+  },
+  "parameters": {
+    "max_iter": 400,
+    "learning_rate": 0.1,
+    "seed": 42,
+    "sqft_band": 250,
+    "lookback_months": 12
+  },
+  "base_value": 1913.9,
+  "range": {
+    "quantiles": [
+      0.1,
+      0.9
+    ],
+    "ratios_by_bedrooms": {
+      "pooled": [
+        0.8203430290257748,
+        1.2015336550210614
+      ],
+      "rows": {
+        "pooled": 6459,
+        "0": 1029,
+        "1": 2210,
+        "2": 2084,
+        "3": 871,
+        "4+": 265
+      },
+      "0": [
+        0.8163453002763518,
+        1.1809460423020912
+      ],
+      "1": [
+        0.823052036911206,
+        1.184253647259344
+      ],
+      "2": [
+        0.8151773018022226,
+        1.2175518527915676
+      ],
+      "3": [
+        0.8244336539874616,
+        1.2423588500295717
+      ],
+      "4+": [
+        0.7868808936451869,
+        1.2158813968100433
+      ]
+    }
+  },
+  "unit_types": {
+    "listed": 16348,
+    "priced": 14871,
+    "dropped_without_comps": 1477
+  },
+  "comps": {
+    "max_miles": 5.0,
+    "n_comps": 10,
+    "sqft_band": 250,
+    "weights": {
+      "location": 0.35,
+      "quality": 0.25,
+      "size": 0.15,
+      "vintage": 0.1,
+      "amenities": 0.15
+    },
+    "not_applied": [
+      "quality (no data)",
+      "property class",
+      "product type",
+      "lease-up",
+      "rent control"
+    ]
+  },
+  "evaluation": {
+    "design": "60/20/20 building split; train before 2026-04-01, test the 6 months before 2026-10-01 on test buildings",
+    "by_bedrooms": [
+      {
+        "bedrooms": "0",
+        "listings": 692,
+        "with_comps_pct": 89.6,
+        "mdape_model_pct": 10.22,
+        "mdape_model_same_rows_pct": 10.5,
+        "mdape_comps_same_rows_pct": 11.31,
+        "range_coverage_pct": 73.55,
+        "median_range_width_pct": 36.46
+      },
+      {
+        "bedrooms": "1",
+        "listings": 2032,
+        "with_comps_pct": 85.53,
+        "mdape_model_pct": 8.94,
+        "mdape_model_same_rows_pct": 8.73,
+        "mdape_comps_same_rows_pct": 10.44,
+        "range_coverage_pct": 78.94,
+        "median_range_width_pct": 36.12
+      },
+      {
+        "bedrooms": "2",
+        "listings": 2123,
+        "with_comps_pct": 82.81,
+        "mdape_model_pct": 9.27,
+        "mdape_model_same_rows_pct": 9.41,
+        "mdape_comps_same_rows_pct": 9.36,
+        "range_coverage_pct": 80.36,
+        "median_range_width_pct": 40.24
+      },
+      {
+        "bedrooms": "3",
+        "listings": 961,
+        "with_comps_pct": 81.37,
+        "mdape_model_pct": 11.95,
+        "mdape_model_same_rows_pct": 11.96,
+        "mdape_comps_same_rows_pct": 11.84,
+        "range_coverage_pct": 77.94,
+        "median_range_width_pct": 41.79
+      },
+      {
+        "bedrooms": "4+",
+        "listings": 240,
+        "with_comps_pct": 50.83,
+        "mdape_model_pct": 10.47,
+        "mdape_model_same_rows_pct": 9.31,
+        "mdape_comps_same_rows_pct": 12.25,
+        "range_coverage_pct": 80.83,
+        "median_range_width_pct": 42.9
+      },
+      {
+        "bedrooms": "all",
+        "listings": 6048,
+        "with_comps_pct": 83.0,
+        "mdape_model_pct": 9.7,
+        "mdape_model_same_rows_pct": 9.65,
+        "mdape_comps_same_rows_pct": 10.45,
+        "range_coverage_pct": 78.74,
+        "median_range_width_pct": 40.24
+      }
+    ]
+  },
+  "known_limits": [
+    "top_down_address1_count and top_down_community_count come from the Dwellsy export and may count listings after the cutoff",
+    "asking rents, not signed leases; no concessions netted out"
+  ]
+}

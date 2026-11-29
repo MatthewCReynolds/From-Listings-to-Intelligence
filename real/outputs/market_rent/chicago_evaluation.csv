@@ -1,0 +1,7 @@
+bedrooms,listings,with_comps_pct,mdape_model_pct,mdape_model_same_rows_pct,mdape_comps_same_rows_pct,range_coverage_pct,median_range_width_pct
+0,692,89.6,10.2,10.5,11.3,73.6,36.5
+1,2032,85.5,8.9,8.7,10.4,78.9,36.1
+2,2123,82.8,9.3,9.4,9.4,80.4,40.2
+3,961,81.4,11.9,12.0,11.8,77.9,41.8
+4+,240,50.8,10.5,9.3,12.2,80.8,42.9
+all,6048,83.0,9.7,9.7,10.4,78.7,40.2

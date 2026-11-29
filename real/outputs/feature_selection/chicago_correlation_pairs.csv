@@ -1,0 +1,711 @@
+variable_1,type_1,variable_2,type_2,spearman,abs_spearman,n_pairs,suggested_1,suggested_2,strength
+amenity__Accessible Bathroom Vanities,flag,amenity__Accessible Kitchen Counters,flag,0.997429178235121,0.997429178235121,292267,drop,drop,redundant
+amenity__Electricity NOT included in rent,flag,amenity__Gas NOT included in rent,flag,0.992751892955376,0.992751892955376,292267,drop,drop,redundant
+amenity__No Small Dogs Allowed,flag,amenity__No Medium Dogs Allowed,flag,0.9830405072805857,0.9830405072805857,292267,drop,drop,redundant
+cafes_1500m,number,restaurants_1500m,number,0.9793035237327012,0.9793035237327012,286844,drop,drop,redundant
+amenity__Pendant Lighting,flag,amenity__Massage Therapist,flag,0.9785024365627816,0.9785024365627816,292267,drop,drop,redundant
+cafes_1500m,number,cafes_1000m,number,0.9730829911982102,0.9730829911982102,286844,drop,drop,redundant
+restaurants_1000m,number,restaurants_1500m,number,0.9726058744877796,0.9726058744877796,286844,keep,drop,redundant
+restaurants_1000m,number,cafes_1000m,number,0.9686248926301605,0.9686248926301605,286844,keep,drop,redundant
+amenity__No Large Dogs Allowed,flag,amenity__No Medium Dogs Allowed,flag,0.9685835798634438,0.9685835798634438,292267,keep,drop,redundant
+amenity__Electricity NOT included in rent,flag,amenity__Unfurnished,flag,0.9655979125116299,0.9655979125116299,292267,drop,drop,redundant
+amenity__Unfurnished,flag,amenity__Gas NOT included in rent,flag,0.9638781126052393,0.9638781126052393,292267,drop,drop,redundant
+amenity__No Large Dogs Allowed,flag,amenity__No Small Dogs Allowed,flag,0.9584333683751425,0.9584333683751425,292267,keep,drop,redundant
+restaurants_1000m,number,cafes_1500m,number,0.9579458408687255,0.9579458408687255,286844,keep,drop,redundant
+restaurants_1500m,number,cafes_1000m,number,0.9557148054041574,0.9557148054041574,286844,drop,drop,redundant
+banks_1500m,number,restaurants_1500m,number,0.9266465185563375,0.9266465185563375,286844,keep,drop,redundant
+restaurants_1000m,number,restaurants_500m,number,0.9211710150718861,0.9211710150718861,286844,keep,drop,redundant
+cafes_500m,number,cafes_1000m,number,0.9193650273653045,0.9193650273653045,286844,keep,drop,redundant
+banks_1500m,number,cafes_1500m,number,0.9184286447742682,0.9184286447742682,286844,keep,drop,redundant
+public_transport_1500m,number,public_transport_1000m,number,0.9137811443073632,0.9137811443073632,286844,keep,drop,redundant
+cafes_500m,number,restaurants_500m,number,0.9133465656395462,0.9133465656395462,286844,keep,drop,redundant
+dist_downtown_km,number,cafes_1500m,number,-0.9073870546850117,0.9073870546850117,286844,keep,drop,redundant
+parks_1500m,number,parks_1000m,number,0.9033426392021288,0.9033426392021288,286844,keep,drop,redundant
+atms_1500m,number,atms_1000m,number,0.9023253045905754,0.9023253045905754,286844,keep,drop,redundant
+pharmacies_1500m,number,pharmacies_1000m,number,0.9014227117531111,0.9014227117531111,286844,drop,drop,redundant
+restaurants_500m,number,cafes_1000m,number,0.9005348225520803,0.9005348225520803,286844,drop,drop,redundant
+dist_downtown_km,number,restaurants_1500m,number,-0.8998361611627177,0.8998361611627177,286844,keep,drop,strong
+restaurants_1000m,number,cafes_500m,number,0.8987346776285784,0.8987346776285784,286844,keep,keep,strong
+amenity__Massage Therapist,flag,amenity__Walk-in Shower,flag,0.8970388827080142,0.8970388827080142,292267,drop,drop,strong
+restaurants_1000m,number,banks_1500m,number,0.8922650288626394,0.8922650288626394,286844,keep,keep,strong
+banks_1500m,number,cafes_1000m,number,0.8883588737004106,0.8883588737004106,286844,keep,drop,strong
+cafes_500m,number,cafes_1500m,number,0.8877727074718728,0.8877727074718728,286844,keep,drop,strong
+amenity__Pendant Lighting,flag,amenity__Walk-in Shower,flag,0.8864801234393086,0.8864801234393086,292267,drop,drop,strong
+restaurants_1500m,number,pharmacies_1500m,number,0.8855768027186167,0.8855768027186167,286844,drop,drop,strong
+cafes_1500m,number,pharmacies_1500m,number,0.883257752972193,0.883257752972193,286844,drop,drop,strong
+convenience_stores_1000m,number,convenience_stores_1500m,number,0.8821946269265775,0.8821946269265775,286844,keep,keep,strong
+amenity__Wine Storage,flag,amenity__Massage Therapist,flag,0.8813716692273721,0.8813716692273721,292267,drop,drop,strong
+banks_1500m,number,banks_1000m,number,0.8808208160520563,0.8808208160520563,286844,keep,drop,strong
+restaurants_1500m,number,restaurants_500m,number,0.8799125589271031,0.8799125589271031,286844,drop,drop,strong
+dist_downtown_km,number,cafes_1000m,number,-0.8796110270144383,0.8796110270144383,286844,keep,drop,strong
+supermarkets_500m,number,nearest_supermarkets_m,number,-0.878753859450366,0.878753859450366,286844,drop,drop,strong
+restaurants_1000m,number,pharmacies_1500m,number,0.8760489918146477,0.8760489918146477,286844,keep,drop,strong
+cafes_1500m,number,restaurants_500m,number,0.8746150853165886,0.8746150853165886,286844,drop,drop,strong
+banks_500m,number,nearest_banks_m,number,-0.8743626212677267,0.8743626212677267,286844,keep,drop,strong
+dist_downtown_km,number,banks_1500m,number,-0.874182980908565,0.874182980908565,286844,keep,keep,strong
+cafes_500m,number,restaurants_1500m,number,0.873052277257406,0.873052277257406,286844,keep,drop,strong
+amenity__Wine Storage,flag,amenity__Pendant Lighting,flag,0.8709950822241851,0.8709950822241851,292267,drop,drop,strong
+cafes_1000m,number,pharmacies_1500m,number,0.8708797362492257,0.8708797362492257,286844,drop,drop,strong
+restaurants_1000m,number,dist_downtown_km,number,-0.8667155661132578,0.8667155661132578,286844,keep,keep,strong
+nearest_pharmacies_m,number,pharmacies_500m,number,-0.8643211977420325,0.8643211977420325,286844,keep,drop,strong
+restaurants_1000m,number,banks_1000m,number,0.8629105319326805,0.8629105319326805,286844,keep,drop,strong
+nearest_atms_m,number,atms_1000m,number,-0.8597149620562113,0.8597149620562113,286844,keep,drop,strong
+banks_1500m,number,atms_1500m,number,0.850292732357135,0.850292732357135,286844,keep,keep,strong
+amenity__Large Dogs OK,flag,amenity__Small Dogs OK,flag,0.8477541882161916,0.8477541882161916,292267,keep,drop,strong
+cafes_1000m,number,banks_1000m,number,0.8468426087187292,0.8468426087187292,286844,drop,drop,strong
+atms_1500m,number,cafes_1500m,number,0.8463556505373521,0.8463556505373521,286844,keep,drop,strong
+public_transport_500m,number,public_transport_1000m,number,0.844433603408091,0.844433603408091,286844,keep,drop,strong
+nearest_hospitals_m,number,hospitals_1500m,number,-0.8427067177760492,0.8427067177760492,286844,drop,drop,strong
+amenity__Dry Cleaning / Laundry Service,flag,amenity__Coffee Bar,flag,0.8425727373594287,0.8425727373594287,292267,drop,drop,strong
+public_transport_1500m,number,convenience_stores_1500m,number,0.8423602239165093,0.8423602239165093,286844,keep,keep,strong
+atms_1500m,number,restaurants_1500m,number,0.8402317316950585,0.8402317316950585,286844,keep,drop,strong
+amenity__Range/Cooktop/Oven,flag,amenity__Refrigerator,flag,0.840142679457259,0.840142679457259,292267,keep,keep,strong
+restaurants_1500m,number,banks_1000m,number,0.8391484297743905,0.8391484297743905,286844,drop,drop,strong
+convenience_stores_1500m,number,restaurants_1500m,number,0.837043946869147,0.837043946869147,286844,keep,drop,strong
+cafes_1500m,number,banks_1000m,number,0.8357303378909475,0.8357303378909475,286844,drop,drop,strong
+public_transport_1500m,number,restaurants_1500m,number,0.8357071326243397,0.8357071326243397,286844,keep,drop,strong
+atms_1500m,number,nearest_atms_m,number,-0.8352854205606847,0.8352854205606847,286844,keep,keep,strong
+banks_1500m,number,pharmacies_1500m,number,0.8345833081181497,0.8345833081181497,286844,keep,drop,strong
+public_transport_1500m,number,cafes_1500m,number,0.827529987890775,0.827529987890775,286844,keep,drop,strong
+nearest_cafes_m,number,cafes_500m,number,-0.8255157255184158,0.8255157255184158,286844,keep,keep,strong
+restaurants_1000m,number,public_transport_1000m,number,0.8250899749379866,0.8250899749379866,286844,keep,drop,strong
+public_transport_1000m,number,cafes_1000m,number,0.8197167220696444,0.8197167220696444,286844,drop,drop,strong
+restaurants_500m,number,pharmacies_1500m,number,0.8188612252295007,0.8188612252295007,286844,drop,drop,strong
+cafes_1500m,number,public_transport_1000m,number,0.818702561756071,0.818702561756071,286844,drop,drop,strong
+atms_1500m,number,cafes_1000m,number,0.8181207068187153,0.8181207068187153,286844,keep,drop,strong
+restaurants_1500m,number,public_transport_1000m,number,0.8180899894609421,0.8180899894609421,286844,drop,drop,strong
+dist_downtown_km,number,public_transport_1500m,number,-0.8180617951913605,0.8180617951913605,286844,keep,keep,strong
+public_transport_1000m,number,pharmacies_1500m,number,0.8175290601654861,0.8175290601654861,286844,drop,drop,strong
+restaurants_1000m,number,convenience_stores_1500m,number,0.8171724120163646,0.8171724120163646,286844,keep,keep,strong
+pharmacies_1500m,number,supermarkets_1500m,number,0.8162232602488516,0.8162232602488516,286844,drop,drop,strong
+restaurants_1000m,number,atms_1500m,number,0.8146958812567434,0.8146958812567434,286844,keep,keep,strong
+cafes_500m,number,pharmacies_1500m,number,0.8113812473337859,0.8113812473337859,286844,keep,drop,strong
+dist_downtown_km,number,public_transport_1000m,number,-0.8104927859725977,0.8104927859725977,286844,keep,drop,strong
+restaurants_1000m,number,public_transport_1500m,number,0.8080678916868466,0.8080678916868466,286844,keep,keep,strong
+banks_1500m,number,restaurants_500m,number,0.806981134028923,0.806981134028923,286844,keep,drop,strong
+nearest_hospitals_m,number,hospitals_1000m,number,-0.8058361236310271,0.8058361236310271,286844,drop,drop,strong
+public_transport_1500m,number,atms_1500m,number,0.8051607612048128,0.8051607612048128,286844,keep,keep,strong
+banks_1500m,number,cafes_500m,number,0.803283537105662,0.803283537105662,286844,keep,keep,strong
+supermarkets_1500m,number,supermarkets_1000m,number,0.8027851466385562,0.8027851466385562,286844,drop,drop,strong
+public_transport_1500m,number,pharmacies_1500m,number,0.8023246490587926,0.8023246490587926,286844,keep,drop,strong
+top_down_address1_count,number,top_down_community_count,number,0.8023030811010836,0.8023030811010836,300000,keep,keep,strong
+amenity__Wine Storage,flag,amenity__Walk-in Shower,flag,0.8006552875097502,0.8006552875097502,292267,drop,drop,strong
+dist_downtown_km,number,cafes_500m,number,-0.7998805213150081,0.7998805213150081,286844,keep,keep,strong
+nearest_cafes_m,number,cafes_1000m,number,-0.7998646003720542,0.7998646003720542,286844,keep,drop,strong
+nearest_pharmacies_m,number,pharmacies_1000m,number,-0.7996136626011785,0.7996136626011785,286844,keep,drop,strong
+convenience_stores_1500m,number,cafes_1500m,number,0.7991634185450163,0.7991634185450163,286844,keep,drop,strong
+public_transport_1500m,number,cafes_1000m,number,0.7984390704168095,0.7984390704168095,286844,keep,drop,strong
+square_feet,number,bedrooms,number,0.7966627845508408,0.7966627845508408,282902,keep,keep,strong
+restaurants_1000m,number,pharmacies_1000m,number,0.7966330287131776,0.7966330287131776,286844,keep,drop,strong
+amenity__Certain Dog Breeds Not Allowed,flag,amenity__No Small Dogs Allowed,flag,0.7948733221137615,0.7948733221137615,292267,drop,drop,strong
+restaurants_500m,number,banks_1000m,number,0.7947544972280782,0.7947544972280782,286844,drop,drop,strong
+atms_1500m,number,pharmacies_1500m,number,0.794264680924873,0.794264680924873,286844,keep,drop,strong
+amenity__No Other Pets Allowed,flag,amenity__No Cats Allowed,flag,0.7929218640793192,0.7929218640793192,292267,drop,drop,strong
+cafes_1000m,number,pharmacies_1000m,number,0.7928710799808201,0.7928710799808201,286844,drop,drop,strong
+convenience_stores_1000m,number,public_transport_1000m,number,0.7896597858136982,0.7896597858136982,286844,keep,drop,strong
+parks_500m,number,parks_1000m,number,0.7894185435063633,0.7894185435063633,286844,drop,drop,strong
+banks_1500m,number,public_transport_1500m,number,0.7886547269739727,0.7886547269739727,286844,keep,keep,strong
+nearest_atms_m,number,atms_500m,number,-0.7884249912415162,0.7884249912415162,286844,keep,keep,strong
+dist_downtown_km,number,restaurants_500m,number,-0.7876976190302368,0.7876976190302368,286844,keep,drop,strong
+amenity__Heat NOT included in rent,flag,amenity__Gas NOT included in rent,flag,0.7866762749167896,0.7866762749167896,292267,drop,drop,strong
+amenity__Designer Lighting,flag,amenity__Efficient/Double Pane Windows,flag,0.7859781042577971,0.7859781042577971,292267,drop,drop,strong
+dist_downtown_km,number,atms_1500m,number,-0.785559230557957,0.785559230557957,286844,keep,keep,strong
+cafes_1500m,number,pharmacies_1000m,number,0.7849012480633311,0.7849012480633311,286844,drop,drop,strong
+amenity__Certain Dog Breeds Not Allowed,flag,amenity__No Medium Dogs Allowed,flag,0.7845840778063664,0.7845840778063664,292267,drop,drop,strong
+dist_downtown_km,number,banks_1000m,number,-0.7840586954459997,0.7840586954459997,286844,keep,drop,strong
+amenity__Electricity NOT included in rent,flag,amenity__Heat NOT included in rent,flag,0.7822629268259966,0.7822629268259966,292267,drop,drop,strong
+restaurants_1500m,number,supermarkets_1500m,number,0.7818822260755101,0.7818822260755101,286844,drop,drop,strong
+nearest_cafes_m,number,cafes_1500m,number,-0.7802493940501374,0.7802493940501374,286844,keep,drop,strong
+public_transport_1500m,number,convenience_stores_1000m,number,0.777339850999905,0.777339850999905,286844,keep,keep,strong
+restaurants_1500m,number,pharmacies_1000m,number,0.7768599878600614,0.7768599878600614,286844,drop,drop,strong
+amenity__Built-in Shelves/Storage,flag,amenity__Massage Therapist,flag,0.7768028785137162,0.7768028785137162,292267,drop,drop,strong
+restaurants_1000m,number,nearest_cafes_m,number,-0.7763164382840465,0.7763164382840465,286844,keep,keep,strong
+cafes_500m,number,banks_1000m,number,0.7762448429232478,0.7762448429232478,286844,keep,drop,strong
+dist_downtown_km,number,pharmacies_1500m,number,-0.7752830409876709,0.7752830409876709,286844,keep,drop,strong
+convenience_stores_1500m,number,public_transport_1000m,number,0.7750886485558158,0.7750886485558158,286844,keep,drop,strong
+restaurants_500m,number,pharmacies_1000m,number,0.7750800299678433,0.7750800299678433,286844,drop,drop,strong
+atms_1500m,number,banks_1000m,number,0.7742530982953293,0.7742530982953293,286844,keep,drop,strong
+convenience_stores_1500m,number,cafes_1000m,number,0.7733595159538807,0.7733595159538807,286844,keep,drop,strong
+restaurants_1000m,number,convenience_stores_1000m,number,0.7733372184548609,0.7733372184548609,286844,keep,keep,strong
+banks_1500m,number,atms_1000m,number,0.7722870516570901,0.7722870516570901,286844,keep,drop,strong
+banks_1500m,number,parks_1500m,number,0.7722614498332738,0.7722614498332738,286844,keep,keep,strong
+amenity__Trash service NOT included in rent,flag,amenity__Water NOT included in rent,flag,0.7717189274978054,0.7717189274978054,292267,drop,drop,strong
+cafes_1500m,number,atms_1000m,number,0.7714798549009699,0.7714798549009699,286844,drop,drop,strong
+restaurants_1500m,number,atms_1000m,number,0.7707745065663644,0.7707745065663644,286844,drop,drop,strong
+atms_1500m,number,public_transport_1000m,number,0.7704588220350843,0.7704588220350843,286844,keep,drop,strong
+banks_1500m,number,supermarkets_1500m,number,0.7694814337120676,0.7694814337120676,286844,keep,drop,strong
+restaurants_1000m,number,atms_1000m,number,0.7693199602817069,0.7693199602817069,286844,keep,drop,strong
+cafes_500m,number,pharmacies_1000m,number,0.7678053418840329,0.7678053418840329,286844,keep,drop,strong
+restaurants_500m,number,public_transport_1000m,number,0.7676806364733026,0.7676806364733026,286844,drop,drop,strong
+amenity__Pendant Lighting,flag,amenity__Built-in Shelves/Storage,flag,0.7676410088700814,0.7676410088700814,292267,drop,drop,strong
+banks_1500m,number,convenience_stores_1500m,number,0.7665428688366529,0.7665428688366529,286844,keep,keep,strong
+convenience_stores_1000m,number,restaurants_1500m,number,0.7664736096865797,0.7664736096865797,286844,keep,drop,strong
+restaurants_1000m,number,supermarkets_1500m,number,0.7664699576132681,0.7664699576132681,286844,keep,drop,strong
+amenity__Coffee Bar,flag,amenity__EV Charging Stations,flag,0.7662476963478883,0.7662476963478883,292267,drop,drop,strong
+nearest_cafes_m,number,restaurants_500m,number,-0.7662419060054662,0.7662419060054662,286844,keep,drop,strong
+amenity__No Large Dogs Allowed,flag,amenity__Certain Dog Breeds Not Allowed,flag,0.7661042510222591,0.7661042510222591,292267,keep,drop,strong
+cafes_1000m,number,atms_1000m,number,0.7659129920799792,0.7659129920799792,286844,drop,drop,strong
+cafes_1500m,number,supermarkets_1500m,number,0.7656549017286634,0.7656549017286634,286844,drop,drop,strong
+public_transport_1500m,number,supermarkets_1500m,number,0.7654366324336372,0.7654366324336372,286844,keep,drop,strong
+convenience_stores_1500m,number,pharmacies_1500m,number,0.7652874654326157,0.7652874654326157,286844,keep,drop,strong
+banks_1000m,number,pharmacies_1500m,number,0.7642015320889175,0.7642015320889175,286844,drop,drop,strong
+convenience_stores_1500m,number,supermarkets_1500m,number,0.7636076023774881,0.7636076023774881,286844,keep,drop,strong
+nearest_cafes_m,number,restaurants_1500m,number,-0.762977998668575,0.762977998668575,286844,keep,drop,strong
+nearest_pharmacies_m,number,pharmacies_1500m,number,-0.7608192520750179,0.7608192520750179,286844,keep,drop,strong
+dist_downtown_km,number,convenience_stores_1500m,number,-0.7604611292061871,0.7604611292061871,286844,keep,keep,strong
+public_transport_1000m,number,pharmacies_1000m,number,0.758229790785863,0.758229790785863,286844,drop,drop,strong
+nearest_atms_m,number,cafes_1500m,number,-0.7577017532218914,0.7577017532218914,286844,keep,drop,strong
+nearest_atms_m,number,restaurants_1500m,number,-0.7573570960332605,0.7573570960332605,286844,keep,drop,strong
+cafes_1000m,number,supermarkets_1500m,number,0.7573167950603784,0.7573167950603784,286844,drop,drop,strong
+amenity__Unfurnished,flag,amenity__Heat NOT included in rent,flag,0.7560625158730038,0.7560625158730038,292267,drop,drop,strong
+public_transport_1000m,number,supermarkets_1500m,number,0.7545317627609591,0.7545317627609591,286844,drop,drop,strong
+cafes_500m,number,public_transport_1000m,number,0.7543322386980548,0.7543322386980548,286844,keep,drop,strong
+restaurants_1000m,number,nearest_atms_m,number,-0.7516087612432537,0.7516087612432537,286844,keep,keep,strong
+nearest_restaurants_m,number,restaurants_500m,number,-0.750437402605223,0.750437402605223,286844,keep,drop,strong
+nearest_atms_m,number,cafes_1000m,number,-0.7494465315403538,0.7494465315403538,286844,keep,drop,strong
+dist_downtown_km,number,parks_1500m,number,-0.7493153055168097,0.7493153055168097,286844,keep,keep,strong
+convenience_stores_1500m,number,restaurants_500m,number,0.7458033690250174,0.7458033690250174,286844,keep,drop,strong
+atms_1500m,number,cafes_500m,number,0.745802812757121,0.745802812757121,286844,keep,keep,strong
+restaurants_1000m,number,supermarkets_1000m,number,0.7446641528673285,0.7446641528673285,286844,keep,drop,strong
+banks_1500m,number,public_transport_1000m,number,0.7438758011699,0.7438758011699,286844,keep,drop,strong
+banks_1500m,number,nearest_atms_m,number,-0.7430612171361,0.7430612171361,286844,keep,keep,strong
+amenity__Efficient/Energy Star Appliances,flag,amenity__Green/LEED Building,flag,0.7407699530143959,0.7407699530143959,292267,drop,drop,strong
+restaurants_500m,number,supermarkets_1000m,number,0.74043957815908,0.74043957815908,286844,drop,drop,strong
+parks_1500m,number,cafes_1500m,number,0.7404292992377177,0.7404292992377177,286844,keep,drop,strong
+public_transport_1000m,number,banks_1000m,number,0.7392580950700263,0.7392580950700263,286844,drop,drop,strong
+parks_1500m,number,restaurants_1500m,number,0.7382656035914266,0.7382656035914266,286844,keep,drop,strong
+parks_1500m,number,parks_500m,number,0.7362536329253416,0.7362536329253416,286844,keep,drop,strong
+public_transport_500m,number,public_transport_1500m,number,0.7348799944702148,0.7348799944702148,286844,keep,keep,strong
+pharmacies_1500m,number,atms_1000m,number,0.7340167955897409,0.7340167955897409,286844,drop,drop,strong
+pharmacies_1500m,number,supermarkets_1000m,number,0.7330040241987256,0.7330040241987256,286844,drop,drop,strong
+nearest_convenience_stores_m,number,convenience_stores_500m,number,-0.7329842160967144,0.7329842160967144,286844,keep,drop,strong
+amenity__Door Attendant,flag,amenity__Concierge,flag,0.7327930321022085,0.7327930321022085,292267,drop,drop,strong
+nearest_atms_m,number,cafes_500m,number,-0.7318931943956936,0.7318931943956936,286844,keep,keep,strong
+public_transport_1500m,number,banks_1000m,number,0.7308326997029396,0.7308326997029396,286844,keep,drop,strong
+amenity__Massage Therapist,flag,amenity__Wine Tasting Room,flag,0.7301375293159075,0.7301375293159075,292267,drop,drop,strong
+cafes_1000m,number,supermarkets_1000m,number,0.7299781624278515,0.7299781624278515,286844,drop,drop,strong
+banks_500m,number,banks_1000m,number,0.7298519896190632,0.7298519896190632,286844,keep,drop,strong
+pharmacies_1000m,number,pharmacies_500m,number,0.729836891306843,0.729836891306843,286844,drop,drop,strong
+convenience_stores_1000m,number,cafes_1500m,number,0.7292459008461567,0.7292459008461567,286844,keep,drop,strong
+public_transport_500m,number,restaurants_500m,number,0.727818785545997,0.727818785545997,286844,keep,drop,strong
+nearest_atms_m,number,restaurants_500m,number,-0.7274821675203236,0.7274821675203236,286844,keep,drop,strong
+public_transport_1000m,number,atms_1000m,number,0.7270749765620768,0.7270749765620768,286844,drop,drop,strong
+convenience_stores_1000m,number,cafes_1000m,number,0.7267686230619539,0.7267686230619539,286844,keep,drop,strong
+atms_1500m,number,restaurants_500m,number,0.7265477775131347,0.7265477775131347,286844,keep,drop,strong
+public_transport_1500m,number,restaurants_500m,number,0.7262063450620696,0.7262063450620696,286844,keep,drop,strong
+restaurants_1500m,number,supermarkets_1000m,number,0.7259159023702829,0.7259159023702829,286844,drop,drop,strong
+public_transport_1500m,number,atms_1000m,number,0.7257301132891258,0.7257301132891258,286844,keep,drop,strong
+nearest_cafes_m,number,nearest_restaurants_m,number,0.7249811229380788,0.7249811229380788,286844,keep,keep,strong
+banks_1000m,number,atms_1000m,number,0.7237252876268728,0.7237252876268728,286844,drop,drop,strong
+public_transport_1000m,number,supermarkets_1000m,number,0.7221168656700057,0.7221168656700057,286844,drop,drop,strong
+banks_1000m,number,nearest_banks_m,number,-0.721823682258762,0.721823682258762,286844,drop,drop,strong
+amenity__Pendant Lighting,flag,amenity__Wine Tasting Room,flag,0.7215530100760729,0.7215530100760729,292267,drop,drop,strong
+nearest_atms_m,number,pharmacies_1500m,number,-0.7209493643463103,0.7209493643463103,286844,keep,drop,strong
+banks_1500m,number,parks_1000m,number,0.7195332885748685,0.7195332885748685,286844,keep,drop,strong
+cafes_1500m,number,supermarkets_1000m,number,0.7188771276398626,0.7188771276398626,286844,drop,drop,strong
+cafes_500m,number,atms_1000m,number,0.7187613518626598,0.7187613518626598,286844,keep,drop,strong
+dist_downtown_km,number,nearest_cafes_m,number,0.7178434564253795,0.7178434564253795,286844,keep,keep,strong
+banks_1500m,number,pharmacies_1000m,number,0.7170233763231417,0.7170233763231417,286844,keep,drop,strong
+cafes_500m,number,supermarkets_1000m,number,0.7159716962226229,0.7159716962226229,286844,keep,drop,strong
+supermarkets_1000m,number,nearest_supermarkets_m,number,-0.7158650550637414,0.7158650550637414,286844,drop,drop,strong
+convenience_stores_1000m,number,restaurants_500m,number,0.7158072243756993,0.7158072243756993,286844,keep,drop,strong
+convenience_stores_1000m,number,pharmacies_1500m,number,0.7158028581783272,0.7158028581783272,286844,keep,drop,strong
+dist_downtown_km,number,nearest_atms_m,number,0.7143069518766216,0.7143069518766216,286844,keep,keep,strong
+public_transport_1500m,number,cafes_500m,number,0.7142021991421417,0.7142021991421417,286844,keep,keep,strong
+parks_1500m,number,cafes_1000m,number,0.7138963339475632,0.7138963339475632,286844,keep,drop,strong
+nearest_cafes_m,number,banks_1500m,number,-0.7131012845065354,0.7131012845065354,286844,keep,keep,strong
+amenity__Business Center,flag,amenity__Clubhouse or Communal Area,flag,0.7130548257236485,0.7130548257236485,292267,drop,drop,strong
+dist_downtown_km,number,atms_1000m,number,-0.7129692358255842,0.7129692358255842,286844,keep,drop,strong
+restaurants_500m,number,supermarkets_1500m,number,0.7109831118644451,0.7109831118644451,286844,drop,drop,strong
+supermarkets_1500m,number,pharmacies_1000m,number,0.7102947845620983,0.7102947845620983,286844,drop,drop,strong
+restaurants_1000m,number,parks_1500m,number,0.7097311964533487,0.7097311964533487,286844,keep,keep,strong
+parks_1500m,number,banks_1000m,number,0.7065394607836006,0.7065394607836006,286844,keep,drop,strong
+convenience_stores_1500m,number,cafes_500m,number,0.7047750481635795,0.7047750481635795,286844,keep,keep,strong
+public_transport_500m,number,cafes_500m,number,0.7046495136591628,0.7046495136591628,286844,keep,keep,strong
+convenience_stores_1000m,number,supermarkets_1500m,number,0.7043741695626151,0.7043741695626151,286844,keep,drop,strong
+amenity__Built-in Shelves/Storage,flag,amenity__Walk-in Shower,flag,0.7035220816987608,0.7035220816987608,292267,drop,drop,strong
+nearest_atms_m,number,public_transport_1000m,number,-0.7028913602978437,0.7028913602978437,286844,keep,drop,strong
+public_transport_500m,number,cafes_1000m,number,0.702628775745922,0.702628775745922,286844,keep,drop,strong
+dist_downtown_km,number,supermarkets_1500m,number,-0.7012803994026698,0.7012803994026698,286844,keep,drop,strong
+dist_downtown_km,number,convenience_stores_1000m,number,-0.7008643727232428,0.7008643727232428,286844,keep,keep,strong
+amenity__Built-in Shelves/Storage,flag,amenity__Accent/Track Lighting,flag,0.7008079204638457,0.7008079204638457,292267,drop,drop,strong
+dist_downtown_km,number,parks_1000m,number,-0.7006849708794439,0.7006849708794439,286844,keep,drop,strong
+public_transport_500m,number,pharmacies_1500m,number,0.7005960509379092,0.7005960509379092,286844,keep,drop,strong
+nearest_cafes_m,number,pharmacies_1500m,number,-0.7002817146257568,0.7002817146257568,286844,keep,drop,strong
+banks_1000m,number,supermarkets_1500m,number,0.7001164926812635,0.7001164926812635,286844,drop,drop,strong
+banks_1000m,number,pharmacies_1000m,number,0.6997102339315737,0.6997102339315737,286844,drop,drop,moderate
+restaurants_1000m,number,nearest_restaurants_m,number,-0.6995994331153422,0.6995994331153422,286844,keep,keep,moderate
+amenity__Door Attendant,flag,amenity__Lake/Pond/Beach,flag,0.6991357285819881,0.6991357285819881,292267,drop,drop,moderate
+amenity__Small Dogs OK,flag,amenity__Cats OK,flag,0.6988775395139181,0.6988775395139181,292267,drop,drop,moderate
+convenience_stores_1000m,number,banks_1000m,number,0.6985026328354802,0.6985026328354802,286844,keep,drop,moderate
+atms_1500m,number,convenience_stores_1500m,number,0.698160550733451,0.698160550733451,286844,keep,keep,moderate
+banks_500m,number,restaurants_500m,number,0.6981393155703794,0.6981393155703794,286844,keep,drop,moderate
+hospitals_1500m,number,hospitals_1000m,number,0.6979090680843183,0.6979090680843183,286844,drop,drop,moderate
+nearest_cafes_m,number,banks_1000m,number,-0.6970621138007006,0.6970621138007006,286844,keep,drop,moderate
+convenience_stores_1500m,number,banks_1000m,number,0.6970189989909223,0.6970189989909223,286844,keep,drop,moderate
+public_transport_1500m,number,nearest_atms_m,number,-0.6965557529223577,0.6965557529223577,286844,keep,keep,moderate
+amenity__Dry Cleaning / Laundry Service,flag,amenity__Green/LEED Building,flag,0.6959709422800274,0.6959709422800274,292267,drop,drop,moderate
+pharmacies_1000m,number,supermarkets_1000m,number,0.6957038923057267,0.6957038923057267,286844,drop,drop,moderate
+nearest_pharmacies_m,number,restaurants_500m,number,-0.6955554409750965,0.6955554409750965,286844,keep,drop,moderate
+restaurants_1000m,number,public_transport_500m,number,0.6949932248322037,0.6949932248322037,286844,keep,keep,moderate
+nearest_restaurants_m,number,cafes_500m,number,-0.6932921220822991,0.6932921220822991,286844,keep,keep,moderate
+amenity__Wine Storage,flag,amenity__Built-in Shelves/Storage,flag,0.692173661274564,0.692173661274564,292267,drop,drop,moderate
+cafes_1500m,number,parks_1000m,number,0.6915797812734011,0.6915797812734011,286844,drop,drop,moderate
+cafes_500m,number,supermarkets_1500m,number,0.6909762792610004,0.6909762792610004,286844,keep,drop,moderate
+public_transport_500m,number,pharmacies_1000m,number,0.690935656180112,0.690935656180112,286844,keep,drop,moderate
+convenience_stores_1000m,number,convenience_stores_500m,number,0.6908262646449082,0.6908262646449082,286844,keep,drop,moderate
+dist_downtown_km,number,public_transport_500m,number,-0.6907488609678992,0.6907488609678992,286844,keep,keep,moderate
+banks_1500m,number,convenience_stores_1000m,number,0.6904751963534695,0.6904751963534695,286844,keep,keep,moderate
+public_transport_500m,number,supermarkets_1000m,number,0.6902728317697622,0.6902728317697622,286844,keep,drop,moderate
+restaurants_500m,number,atms_1000m,number,0.6899351391453016,0.6899351391453016,286844,drop,drop,moderate
+atms_1500m,number,pharmacies_1000m,number,0.6888563336237641,0.6888563336237641,286844,keep,drop,moderate
+banks_1500m,number,supermarkets_1000m,number,0.6882317904811857,0.6882317904811857,286844,keep,drop,moderate
+nearest_pharmacies_m,number,cafes_500m,number,-0.6868869742928254,0.6868869742928254,286844,keep,keep,moderate
+public_transport_500m,number,cafes_1500m,number,0.6861037352644846,0.6861037352644846,286844,keep,drop,moderate
+amenity__Pet Care/Grooming,flag,amenity__EV Charging Stations,flag,0.6855036514204366,0.6855036514204366,292267,keep,drop,moderate
+atms_1500m,number,supermarkets_1500m,number,0.6848350206965671,0.6848350206965671,286844,keep,drop,moderate
+amenity__Theatre/Media Center,flag,amenity__Backsplash,flag,0.6847943798517239,0.6847943798517239,292267,drop,drop,moderate
+parks_1500m,number,atms_1500m,number,0.6847492301399746,0.6847492301399746,286844,keep,keep,moderate
+restaurants_1500m,number,parks_1000m,number,0.6845110722605571,0.6845110722605571,286844,drop,drop,moderate
+nearest_restaurants_m,number,cafes_1000m,number,-0.6843659695890223,0.6843659695890223,286844,keep,drop,moderate
+public_transport_500m,number,restaurants_1500m,number,0.6809626304202161,0.6809626304202161,286844,keep,drop,moderate
+pharmacies_1500m,number,pharmacies_500m,number,0.6800970697395801,0.6800970697395801,286844,drop,drop,moderate
+dist_downtown_km,number,pharmacies_1000m,number,-0.6799814180592169,0.6799814180592169,286844,keep,drop,moderate
+public_transport_1500m,number,pharmacies_1000m,number,0.6797940310025493,0.6797940310025493,286844,keep,drop,moderate
+amenity__Dry Cleaning / Laundry Service,flag,amenity__EV Charging Stations,flag,0.6797783052327878,0.6797783052327878,292267,drop,drop,moderate
+nearest_restaurants_m,number,restaurants_1500m,number,-0.67854938676306,0.67854938676306,286844,keep,drop,moderate
+nearest_cafes_m,number,public_transport_1000m,number,-0.677828923029284,0.677828923029284,286844,keep,drop,moderate
+restaurants_500m,number,nearest_banks_m,number,-0.6762497655892488,0.6762497655892488,286844,drop,drop,moderate
+amenity__Coffee Bar,flag,amenity__Green/LEED Building,flag,0.6759442548523432,0.6759442548523432,292267,drop,drop,moderate
+cafes_1000m,number,parks_1000m,number,0.6749845780542447,0.6749845780542447,286844,drop,drop,moderate
+nearest_restaurants_m,number,cafes_1500m,number,-0.6744856681426461,0.6744856681426461,286844,keep,drop,moderate
+nearest_cafes_m,number,pharmacies_1000m,number,-0.6742815315017283,0.6742815315017283,286844,keep,drop,moderate
+restaurants_1000m,number,nearest_pharmacies_m,number,-0.6740043885819399,0.6740043885819399,286844,keep,keep,moderate
+nearest_atms_m,number,banks_1000m,number,-0.6735655510803287,0.6735655510803287,286844,keep,drop,moderate
+nearest_atms_m,number,pharmacies_1000m,number,-0.6720910713707741,0.6720910713707741,286844,keep,drop,moderate
+amenity__Gym/Fitness Center,flag,amenity__Business Center,flag,0.6713268475530245,0.6713268475530245,292267,keep,drop,moderate
+banks_1000m,number,supermarkets_1000m,number,0.6680447095302696,0.6680447095302696,286844,drop,drop,moderate
+convenience_stores_1000m,number,cafes_500m,number,0.6677061611612779,0.6677061611612779,286844,keep,keep,moderate
+atms_500m,number,atms_1000m,number,0.6673483815864145,0.6673483815864145,286844,keep,drop,moderate
+parks_1500m,number,public_transport_1500m,number,0.6671428025143413,0.6671428025143413,286844,keep,keep,moderate
+amenity__Door Attendant,flag,amenity__Coffee Bar,flag,0.6668837939332553,0.6668837939332553,292267,drop,drop,moderate
+amenity__Smoke Free,flag,amenity__Recycling included in rent,flag,0.6668530969874631,0.6668530969874631,292267,drop,drop,moderate
+nearest_pharmacies_m,number,cafes_1000m,number,-0.6668165783689266,0.6668165783689266,286844,keep,drop,moderate
+parks_1500m,number,supermarkets_1500m,number,0.6666694320399897,0.6666694320399897,286844,keep,drop,moderate
+public_transport_500m,number,supermarkets_1500m,number,0.6662542080577254,0.6662542080577254,286844,keep,drop,moderate
+amenity__Pet Care/Grooming,flag,amenity__Dry Cleaning / Laundry Service,flag,0.6660842115136735,0.6660842115136735,292267,keep,drop,moderate
+public_transport_1500m,number,supermarkets_1000m,number,0.6634875150504609,0.6634875150504609,286844,keep,drop,moderate
+amenity__Trash service included in rent,flag,amenity__Electricity NOT included in rent,flag,0.6633597070699317,0.6633597070699317,292267,keep,drop,moderate
+banks_1500m,number,nearest_banks_m,number,-0.663007516631186,0.663007516631186,286844,keep,drop,moderate
+amenity__Trash service included in rent,flag,amenity__Gas NOT included in rent,flag,0.6625720282035577,0.6625720282035577,292267,keep,drop,moderate
+restaurants_1000m,number,parks_1000m,number,0.6618007080974969,0.6618007080974969,286844,keep,drop,moderate
+amenity__Walk-in Shower,flag,amenity__Wine Tasting Room,flag,0.6614844613777923,0.6614844613777923,292267,drop,drop,moderate
+nearest_pharmacies_m,number,cafes_1500m,number,-0.6605294141234244,0.6605294141234244,286844,keep,drop,moderate
+convenience_stores_1500m,number,supermarkets_1000m,number,0.6604026462375859,0.6604026462375859,286844,keep,drop,moderate
+amenity__Recycling included in rent,flag,amenity__Emergency Maintenance,flag,0.6584442667209532,0.6584442667209532,292267,drop,drop,moderate
+public_transport_500m,number,convenience_stores_1000m,number,0.6578139062102776,0.6578139062102776,286844,keep,keep,moderate
+public_transport_500m,number,nearest_public_transport_m,number,-0.6575806212426849,0.6575806212426849,286844,keep,keep,moderate
+supermarkets_500m,number,supermarkets_1000m,number,0.657289537696116,0.657289537696116,286844,drop,drop,moderate
+banks_1500m,number,banks_500m,number,0.6561547022664835,0.6561547022664835,286844,keep,keep,moderate
+parks_1500m,number,restaurants_500m,number,0.6558965466877521,0.6558965466877521,286844,keep,drop,moderate
+nearest_pharmacies_m,number,restaurants_1500m,number,-0.6554936132024337,0.6554936132024337,286844,keep,drop,moderate
+amenity__Large Dogs OK,flag,amenity__Cats OK,flag,0.6548832399713624,0.6548832399713624,292267,keep,drop,moderate
+pharmacies_1000m,number,atms_1000m,number,0.654200715407022,0.654200715407022,286844,drop,drop,moderate
+amenity__Trash service included in rent,flag,amenity__Unfurnished,flag,0.653106950326302,0.653106950326302,292267,keep,drop,moderate
+atms_1500m,number,parks_1000m,number,0.6529748081665198,0.6529748081665198,286844,keep,drop,moderate
+convenience_stores_1500m,number,pharmacies_1000m,number,0.6526111492493343,0.6526111492493343,286844,keep,drop,moderate
+dist_downtown_km,number,nearest_restaurants_m,number,0.6522071406709621,0.6522071406709621,286844,keep,keep,moderate
+banks_1000m,number,parks_1000m,number,0.6514123396884585,0.6514123396884585,286844,drop,drop,moderate
+nearest_cafes_m,number,atms_1500m,number,-0.6508068975173492,0.6508068975173492,286844,keep,keep,moderate
+dist_downtown_km,number,supermarkets_1000m,number,-0.6500380348384046,0.6500380348384046,286844,keep,drop,moderate
+amenity__Wine Storage,flag,amenity__Wine Tasting Room,flag,0.649932007270281,0.649932007270281,292267,drop,drop,moderate
+parks_1500m,number,cafes_500m,number,0.6485201837528002,0.6485201837528002,286844,keep,keep,moderate
+nearest_cafes_m,number,nearest_atms_m,number,0.6469639865506389,0.6469639865506389,286844,keep,keep,moderate
+parks_1000m,number,supermarkets_1500m,number,0.6468391316326548,0.6468391316326548,286844,drop,drop,moderate
+public_transport_500m,number,convenience_stores_1500m,number,0.6462129488037187,0.6462129488037187,286844,keep,keep,moderate
+nearest_cafes_m,number,convenience_stores_1500m,number,-0.6454181374670498,0.6454181374670498,286844,keep,keep,moderate
+public_transport_500m,number,nearest_atms_m,number,-0.6444597356399306,0.6444597356399306,286844,keep,keep,moderate
+nearest_restaurants_m,number,banks_1500m,number,-0.6444144104020858,0.6444144104020858,286844,keep,keep,moderate
+nearest_cafes_m,number,public_transport_500m,number,-0.6442865196939085,0.6442865196939085,286844,keep,keep,moderate
+cafes_500m,number,banks_500m,number,0.6434967863385426,0.6434967863385426,286844,keep,keep,moderate
+amenity__Concierge,flag,amenity__Dry Cleaning / Laundry Service,flag,0.6432057229176598,0.6432057229176598,292267,drop,drop,moderate
+nearest_restaurants_m,number,banks_1000m,number,-0.6431758332608929,0.6431758332608929,286844,keep,drop,moderate
+amenity__Concierge,flag,amenity__Theatre/Media Center,flag,0.6421317213873566,0.6421317213873566,292267,drop,drop,moderate
+convenience_stores_1000m,number,pharmacies_1000m,number,0.642047402136092,0.642047402136092,286844,keep,drop,moderate
+amenity__Trails,flag,amenity__Two Tone Cabinets,flag,0.641937107483019,0.641937107483019,292267,drop,drop,moderate
+amenity__Pet Care/Grooming,flag,amenity__Coffee Bar,flag,0.6409835862954165,0.6409835862954165,292267,keep,drop,moderate
+atms_1500m,number,supermarkets_1000m,number,0.6394277204153709,0.6394277204153709,286844,keep,drop,moderate
+nearest_pharmacies_m,number,public_transport_1000m,number,-0.6391914110097435,0.6391914110097435,286844,keep,drop,moderate
+restaurants_1000m,number,banks_500m,number,0.6390304319278426,0.6390304319278426,286844,keep,keep,moderate
+banks_500m,number,cafes_1000m,number,0.6384843597274834,0.6384843597274834,286844,keep,drop,moderate
+convenience_stores_1000m,number,supermarkets_1000m,number,0.6383534146157958,0.6383534146157958,286844,keep,drop,moderate
+convenience_stores_1500m,number,atms_1000m,number,0.6381914239980637,0.6381914239980637,286844,keep,drop,moderate
+nearest_cafes_m,number,public_transport_1500m,number,-0.6378116577408028,0.6378116577408028,286844,keep,keep,moderate
+amenity__Pet Care/Grooming,flag,amenity__Concierge,flag,0.6375328664221785,0.6375328664221785,292267,keep,drop,moderate
+parks_1500m,number,convenience_stores_1500m,number,0.6372336011109722,0.6372336011109722,286844,keep,keep,moderate
+amenity__Guest Accomodations,flag,amenity__Housekeeping Available,flag,0.6365342925756952,0.6365342925756952,292267,drop,drop,moderate
+n_amenities,number,amenity__WiFi/High-Speed Internet Available,flag,0.6364616779627688,0.6364616779627688,292267,keep,drop,moderate
+nearest_restaurants_m,number,nearest_banks_m,number,0.6353687530123339,0.6353687530123339,286844,keep,drop,moderate
+cafes_500m,number,pharmacies_500m,number,0.6352657044070091,0.6352657044070091,286844,keep,drop,moderate
+convenience_stores_1000m,number,atms_1500m,number,0.6349816826957074,0.6349816826957074,286844,keep,keep,moderate
+cafes_500m,number,parks_1000m,number,0.6341559950837544,0.6341559950837544,286844,keep,drop,moderate
+parks_1500m,number,public_transport_1000m,number,0.6334452911875121,0.6334452911875121,286844,keep,drop,moderate
+parks_1500m,number,pharmacies_1500m,number,0.6330349414930995,0.6330349414930995,286844,keep,drop,moderate
+nearest_cafes_m,number,supermarkets_1500m,number,-0.6327837224175131,0.6327837224175131,286844,keep,drop,moderate
+restaurants_500m,number,pharmacies_500m,number,0.6307542039173466,0.6307542039173466,286844,drop,drop,moderate
+amenity__Concierge,flag,amenity__Clubhouse or Communal Area,flag,0.6300245091793626,0.6300245091793626,292267,drop,drop,moderate
+amenity__Concierge,flag,amenity__Lake/Pond/Beach,flag,0.6282108972748851,0.6282108972748851,292267,drop,drop,moderate
+amenity__Door Attendant,flag,amenity__Guest Accomodations,flag,0.6272483951402245,0.6272483951402245,292267,drop,drop,moderate
+restaurants_500m,number,parks_1000m,number,0.626985956571315,0.626985956571315,286844,drop,drop,moderate
+amenity__No Other Pets Allowed,flag,amenity__Certain Dog Breeds Not Allowed,flag,0.6268278411123165,0.6268278411123165,292267,drop,drop,moderate
+nearest_pharmacies_m,number,supermarkets_1000m,number,-0.6267519332815741,0.6267519332815741,286844,keep,drop,moderate
+amenity__No-Step or Ramped Entry,flag,amenity__Dry Cleaning / Laundry Service,flag,0.6263928865696944,0.6263928865696944,292267,drop,drop,moderate
+amenity__Pet Restrictions May Apply,flag,amenity__Medium Dogs OK,flag,0.6263908897387997,0.6263908897387997,292267,keep,drop,moderate
+nearest_atms_m,number,convenience_stores_1500m,number,-0.6262451999670998,0.6262451999670998,286844,keep,keep,moderate
+parks_1500m,number,nearest_atms_m,number,-0.6244912738805252,0.6244912738805252,286844,keep,keep,moderate
+restaurants_1000m,number,nearest_banks_m,number,-0.6240420997010798,0.6240420997010798,286844,keep,drop,moderate
+nearest_atms_m,number,supermarkets_1500m,number,-0.6238594659423349,0.6238594659423349,286844,keep,drop,moderate
+nearest_cafes_m,number,supermarkets_1000m,number,-0.6236553094099277,0.6236553094099277,286844,keep,drop,moderate
+amenity__On-Site Management,flag,amenity__Business Center,flag,0.6230806345227309,0.6230806345227309,292267,drop,drop,moderate
+banks_500m,number,cafes_1500m,number,0.6223199204719089,0.6223199204719089,286844,keep,drop,moderate
+amenity__Concierge,flag,amenity__Coffee Bar,flag,0.6220885065552744,0.6220885065552744,292267,drop,drop,moderate
+nearest_parks_m,number,parks_500m,number,-0.6220476833464587,0.6220476833464587,286844,keep,drop,moderate
+public_transport_500m,number,nearest_pharmacies_m,number,-0.621625059623847,0.621625059623847,286844,keep,keep,moderate
+nearest_cafes_m,number,parks_1500m,number,-0.6216028354359431,0.6216028354359431,286844,keep,keep,moderate
+cafes_1000m,number,nearest_banks_m,number,-0.620944838027776,0.620944838027776,286844,drop,drop,moderate
+nearest_atms_m,number,supermarkets_1000m,number,-0.6207775618434163,0.6207775618434163,286844,keep,drop,moderate
+public_transport_500m,number,nearest_restaurants_m,number,-0.6206171511118865,0.6206171511118865,286844,keep,keep,moderate
+public_transport_500m,number,atms_1500m,number,0.6205961767587715,0.6205961767587715,286844,keep,keep,moderate
+amenity__On-Site Management,flag,amenity__Package Receiving,flag,0.6199991035295692,0.6199991035295692,292267,drop,drop,moderate
+banks_1500m,number,parks_500m,number,0.6198091730372376,0.6198091730372376,286844,keep,drop,moderate
+cafes_500m,number,nearest_banks_m,number,-0.6192386689924315,0.6192386689924315,286844,keep,drop,moderate
+parks_1000m,number,pharmacies_1500m,number,0.6192102884853242,0.6192102884853242,286844,drop,drop,moderate
+amenity__Guest Accomodations,flag,amenity__Lake/Pond/Beach,flag,0.6189987754508959,0.6189987754508959,292267,drop,drop,moderate
+nearest_cafes_m,number,atms_1000m,number,-0.6188414032644466,0.6188414032644466,286844,keep,drop,moderate
+nearest_restaurants_m,number,pharmacies_1500m,number,-0.6177226047533633,0.6177226047533633,286844,keep,drop,moderate
+amenity__Individual Thermostat,flag,amenity__Tenant Portal,flag,0.6175220494914977,0.6175220494914977,292267,drop,drop,moderate
+public_transport_500m,number,nearest_supermarkets_m,number,-0.6173449650649936,0.6173449650649936,286844,keep,drop,moderate
+public_transport_500m,number,banks_1500m,number,0.6168895893273706,0.6168895893273706,286844,keep,keep,moderate
+nearest_cafes_m,number,nearest_pharmacies_m,number,0.6161527075469105,0.6161527075469105,286844,keep,keep,moderate
+amenity__Landscaped Exterior,flag,amenity__Snow Removal included in rent,flag,0.6149864711018296,0.6149864711018296,292267,drop,drop,moderate
+nearest_restaurants_m,number,public_transport_1000m,number,-0.6145391267601239,0.6145391267601239,286844,keep,drop,moderate
+amenity__No-Step or Ramped Entry,flag,amenity__EV Charging Stations,flag,0.6141215168301969,0.6141215168301969,292267,drop,drop,moderate
+supermarkets_1500m,number,atms_1000m,number,0.6136756315980645,0.6136756315980645,286844,drop,drop,moderate
+public_transport_500m,number,banks_1000m,number,0.6135829649039731,0.6135829649039731,286844,keep,drop,moderate
+nearest_cafes_m,number,convenience_stores_1000m,number,-0.6134253140218368,0.6134253140218368,286844,keep,keep,moderate
+amenity__Swimming Pool,flag,amenity__On-Site Management,flag,0.6120938065842043,0.6120938065842043,292267,keep,drop,moderate
+cafes_1500m,number,nearest_banks_m,number,-0.6111712035272255,0.6111712035272255,286844,drop,drop,moderate
+parks_1500m,number,supermarkets_1000m,number,0.6107218950076634,0.6107218950076634,286844,keep,drop,moderate
+banks_500m,number,restaurants_1500m,number,0.6106243453233589,0.6106243453233589,286844,keep,drop,moderate
+nearest_restaurants_m,number,nearest_public_transport_m,number,0.6106093575117885,0.6106093575117885,286844,keep,keep,moderate
+amenity__Door Attendant,flag,amenity__Emergency Maintenance,flag,0.6086391126412873,0.6086391126412873,292267,drop,drop,moderate
+amenity__Door Attendant,flag,amenity__Dry Cleaning / Laundry Service,flag,0.6076546032749067,0.6076546032749067,292267,drop,drop,moderate
+public_transport_1500m,number,parks_1000m,number,0.6070238465067839,0.6070238465067839,286844,keep,drop,moderate
+restaurants_1500m,number,nearest_banks_m,number,-0.6065053155992302,0.6065053155992302,286844,drop,drop,moderate
+amenity__Business Center,flag,amenity__Concierge,flag,0.60650430146056,0.60650430146056,292267,drop,drop,moderate
+parks_1500m,number,atms_1000m,number,0.6064461986555175,0.6064461986555175,286844,keep,drop,moderate
+dist_downtown_km,number,parks_500m,number,-0.6060937167949318,0.6060937167949318,286844,keep,drop,moderate
+nearest_cafes_m,number,parks_1000m,number,-0.6054706332325546,0.6054706332325546,286844,keep,drop,moderate
+amenity__Garbage Disposal,flag,amenity__Sewage included in rent,flag,0.6048638426973743,0.6048638426973743,292267,drop,drop,moderate
+convenience_stores_1000m,number,atms_1000m,number,0.603984818596252,0.603984818596252,286844,keep,drop,moderate
+amenity__Door Attendant,flag,amenity__Recycling included in rent,flag,0.6035088798819255,0.6035088798819255,292267,drop,drop,moderate
+amenity__Business Center,flag,amenity__Package Receiving,flag,0.6026026119790183,0.6026026119790183,292267,drop,drop,moderate
+restaurants_500m,number,nearest_supermarkets_m,number,-0.6018803662248513,0.6018803662248513,286844,drop,drop,moderate
+nearest_atms_m,number,parks_1000m,number,-0.6016546671878678,0.6016546671878678,286844,keep,drop,moderate
+banks_1500m,number,nearest_pharmacies_m,number,-0.6013785854963805,0.6013785854963805,286844,keep,keep,moderate
+public_transport_1000m,number,parks_1000m,number,0.600967199477417,0.600967199477417,286844,drop,drop,moderate
+parks_1500m,number,convenience_stores_1000m,number,0.6007402072080805,0.6007402072080805,286844,keep,keep,moderate
+parks_1000m,number,supermarkets_1000m,number,0.6007026687601529,0.6007026687601529,286844,drop,drop,moderate
+nearest_pharmacies_m,number,supermarkets_1500m,number,-0.6003055069171878,0.6003055069171878,286844,keep,drop,moderate
+amenity__No Cats Allowed,flag,amenity__No Medium Dogs Allowed,flag,0.5977344694986338,0.5977344694986338,292267,drop,drop,moderate
+cafes_1000m,number,pharmacies_500m,number,0.5970895416592525,0.5970895416592525,286844,drop,drop,moderate
+n_photos,number,amenity__On-Site Management,flag,0.596750112738281,0.596750112738281,285073,keep,drop,moderate
+nearest_restaurants_m,number,nearest_atms_m,number,0.5966562559871745,0.5966562559871745,286844,keep,keep,moderate
+amenity__Guest Accomodations,flag,amenity__Recycling included in rent,flag,0.5960120497492396,0.5960120497492396,292267,drop,drop,moderate
+convenience_stores_1500m,number,convenience_stores_500m,number,0.5957419862255376,0.5957419862255376,286844,keep,drop,moderate
+atms_1000m,number,supermarkets_1000m,number,0.5951749220145075,0.5951749220145075,286844,drop,drop,moderate
+amenity__No Small Dogs Allowed,flag,amenity__No Cats Allowed,flag,0.5942573420026169,0.5942573420026169,292267,drop,drop,moderate
+nearest_cafes_m,number,nearest_banks_m,number,0.594156476726543,0.594156476726543,286844,keep,drop,moderate
+amenity__No Large Dogs Allowed,flag,amenity__No Cats Allowed,flag,0.593768294515545,0.593768294515545,292267,keep,drop,moderate
+nearest_restaurants_m,number,pharmacies_1000m,number,-0.5935167583406504,0.5935167583406504,286844,keep,drop,moderate
+convenience_stores_1000m,number,nearest_atms_m,number,-0.5924171622118254,0.5924171622118254,286844,keep,keep,moderate
+restaurants_1000m,number,pharmacies_500m,number,0.5919895731894347,0.5919895731894347,286844,keep,drop,moderate
+public_transport_500m,number,pharmacies_500m,number,0.5919495758873984,0.5919495758873984,286844,keep,drop,moderate
+amenity__Guest Accomodations,flag,amenity__EV Charging Stations,flag,0.5878633250253322,0.5878633250253322,292267,drop,drop,moderate
+parks_1000m,number,atms_1000m,number,0.586522756504305,0.586522756504305,286844,drop,drop,moderate
+amenity__Door Attendant,flag,amenity__EV Charging Stations,flag,0.58595865987148,0.58595865987148,292267,drop,drop,moderate
+nearest_restaurants_m,number,banks_500m,number,-0.5859480964494033,0.5859480964494033,286844,keep,keep,moderate
+amenity__Emergency Maintenance,flag,amenity__Coffee Bar,flag,0.5858273409989304,0.5858273409989304,292267,drop,drop,moderate
+amenity__Lake/Pond/Beach,flag,amenity__Recycling included in rent,flag,0.5853147131601815,0.5853147131601815,292267,drop,drop,moderate
+cafes_1500m,number,pharmacies_500m,number,0.5851463288959309,0.5851463288959309,286844,drop,drop,moderate
+amenity__Door Attendant,flag,amenity__Business Center,flag,0.585080259922695,0.585080259922695,292267,drop,drop,moderate
+atms_1500m,number,atms_500m,number,0.5846926083098247,0.5846926083098247,286844,keep,keep,moderate
+amenity__On-Site Management,flag,amenity__Clubhouse or Communal Area,flag,0.5845768901833757,0.5845768901833757,292267,drop,drop,moderate
+amenity__Recycling included in rent,flag,amenity__Coffee Bar,flag,0.5840351955531442,0.5840351955531442,292267,drop,drop,moderate
+cafes_1500m,number,parks_500m,number,0.5835880197188333,0.5835880197188333,286844,drop,drop,moderate
+parks_500m,number,supermarkets_1500m,number,0.5835659208800927,0.5835659208800927,286844,drop,drop,moderate
+nearest_atms_m,number,nearest_pharmacies_m,number,0.5833979633278147,0.5833979633278147,286844,keep,keep,moderate
+amenity__Recycling included in rent,flag,amenity__Bike Storage,flag,0.582166688752558,0.582166688752558,292267,drop,drop,moderate
+nearest_restaurants_m,number,supermarkets_1500m,number,-0.5813401015078973,0.5813401015078973,286844,keep,drop,moderate
+nearest_restaurants_m,number,parks_1500m,number,-0.5803416598909059,0.5803416598909059,286844,keep,keep,moderate
+nearest_restaurants_m,number,supermarkets_1000m,number,-0.5801058528410541,0.5801058528410541,286844,keep,drop,moderate
+amenity__Lake/Pond/Beach,flag,amenity__Coffee Bar,flag,0.5799820577254149,0.5799820577254149,292267,drop,drop,moderate
+banks_500m,number,pharmacies_1500m,number,0.5798279520052861,0.5798279520052861,286844,keep,drop,moderate
+public_transport_500m,number,supermarkets_500m,number,0.5793953224508277,0.5793953224508277,286844,keep,drop,moderate
+cafes_1000m,number,parks_500m,number,0.5789505647830793,0.5789505647830793,286844,drop,drop,moderate
+nearest_pharmacies_m,number,banks_1000m,number,-0.5787720083950457,0.5787720083950457,286844,keep,drop,moderate
+amenity__Pet Care/Grooming,flag,amenity__No-Step or Ramped Entry,flag,0.5784913254545115,0.5784913254545115,292267,keep,drop,moderate
+dist_downtown_km,number,nearest_pharmacies_m,number,0.5783703024231477,0.5783703024231477,286844,keep,keep,moderate
+amenity__Door Attendant,flag,amenity__Housekeeping Available,flag,0.5775106247076727,0.5775106247076727,292267,drop,drop,moderate
+amenity__Pet Care/Grooming,flag,amenity__Door Attendant,flag,0.5773682045098103,0.5773682045098103,292267,keep,drop,moderate
+full_baths,number,square_feet,number,0.576081876062892,0.576081876062892,282859,keep,keep,moderate
+amenity__Pet Care/Grooming,flag,amenity__Theatre/Media Center,flag,0.5754249415921123,0.5754249415921123,292267,keep,drop,moderate
+convenience_stores_1500m,number,parks_1000m,number,0.5751534401574567,0.5751534401574567,286844,keep,drop,moderate
+nearest_restaurants_m,number,convenience_stores_1500m,number,-0.5748486504238656,0.5748486504238656,286844,keep,keep,moderate
+restaurants_1500m,number,pharmacies_500m,number,0.5747311584134835,0.5747311584134835,286844,drop,drop,moderate
+amenity__Dry Cleaning / Laundry Service,flag,amenity__Efficient/Energy Star Appliances,flag,0.5744682401945879,0.5744682401945879,292267,drop,drop,moderate
+restaurants_1500m,number,parks_500m,number,0.5741795961469551,0.5741795961469551,286844,drop,drop,moderate
+nearest_public_transport_m,number,public_transport_1000m,number,-0.5741587039575248,0.5741587039575248,286844,keep,drop,moderate
+nearest_pharmacies_m,number,nearest_supermarkets_m,number,0.5739282321453824,0.5739282321453824,286844,keep,drop,moderate
+amenity__Garage or Covered Parking,flag,amenity__Clubhouse or Communal Area,flag,0.573504046455691,0.573504046455691,292267,keep,drop,moderate
+public_transport_500m,number,atms_1000m,number,0.5734982392880018,0.5734982392880018,286844,keep,drop,moderate
+amenity__Built-in Shelves/Storage,flag,amenity__Wine Tasting Room,flag,0.5728270047818764,0.5728270047818764,292267,drop,drop,moderate
+amenity__Pet Care/Grooming,flag,amenity__Green/LEED Building,flag,0.5727953794711638,0.5727953794711638,292267,keep,drop,moderate
+public_transport_1000m,number,pharmacies_500m,number,0.572740614949267,0.572740614949267,286844,drop,drop,moderate
+nearest_restaurants_m,number,public_transport_1500m,number,-0.5715027621565714,0.5715027621565714,286844,keep,keep,moderate
+public_transport_500m,number,convenience_stores_500m,number,0.5709348822920799,0.5709348822920799,286844,keep,drop,moderate
+public_transport_1500m,number,nearest_pharmacies_m,number,-0.5707827418793555,0.5707827418793555,286844,keep,keep,moderate
+amenity__Concierge,flag,amenity__Emergency Maintenance,flag,0.5699121995265382,0.5699121995265382,292267,drop,drop,moderate
+nearest_restaurants_m,number,nearest_pharmacies_m,number,0.5697651238653288,0.5697651238653288,286844,keep,keep,moderate
+dist_downtown_km,number,banks_500m,number,-0.5693512915301061,0.5693512915301061,286844,keep,keep,moderate
+pharmacies_500m,number,supermarkets_1000m,number,0.5689995984899083,0.5689995984899083,286844,drop,drop,moderate
+dist_downtown_km,number,nearest_banks_m,number,0.5685622867908041,0.5685622867908041,286844,keep,drop,moderate
+nearest_restaurants_m,number,convenience_stores_1000m,number,-0.5683761850392672,0.5683761850392672,286844,keep,keep,moderate
+restaurants_500m,number,convenience_stores_500m,number,0.5679135641148224,0.5679135641148224,286844,drop,drop,moderate
+amenity__No-Step or Ramped Entry,flag,amenity__Coffee Bar,flag,0.5676643827880532,0.5676643827880532,292267,drop,drop,moderate
+amenity__Concierge,flag,amenity__Recycling included in rent,flag,0.5674536368694044,0.5674536368694044,292267,drop,drop,moderate
+nearest_restaurants_m,number,atms_1500m,number,-0.5673443298603703,0.5673443298603703,286844,keep,keep,moderate
+public_transport_500m,number,nearest_banks_m,number,-0.5669385969028193,0.5669385969028193,286844,keep,drop,moderate
+top_down_community_count,number,amenity__On-Site Management,flag,0.5669039422362319,0.5669039422362319,292267,keep,drop,moderate
+amenity__Clubhouse or Communal Area,flag,amenity__Package Receiving,flag,0.5668967864382597,0.5668967864382597,292267,drop,drop,moderate
+amenity__Lake/Pond/Beach,flag,amenity__Emergency Maintenance,flag,0.5667295168215377,0.5667295168215377,292267,drop,drop,moderate
+atms_1500m,number,nearest_pharmacies_m,number,-0.5667090062853395,0.5667090062853395,286844,keep,keep,moderate
+nearest_banks_m,number,pharmacies_1500m,number,-0.5662238015680781,0.5662238015680781,286844,drop,drop,moderate
+parks_500m,number,banks_1000m,number,0.5661676190764132,0.5661676190764132,286844,drop,drop,moderate
+amenity__Gym/Fitness Center,flag,amenity__Clubhouse or Communal Area,flag,0.5656232991531592,0.5656232991531592,292267,keep,drop,moderate
+amenity__Massage Therapist,flag,amenity__Accent/Track Lighting,flag,0.5655845791230545,0.5655845791230545,292267,drop,drop,moderate
+cafes_500m,number,atms_500m,number,0.5655611747836495,0.5655611747836495,286844,keep,keep,moderate
+amenity__Unfurnished,flag,amenity__Large Closets,flag,0.565180492728494,0.565180492728494,292267,drop,drop,moderate
+amenity__Door Attendant,flag,amenity__Theatre/Media Center,flag,0.5650482383974365,0.5650482383974365,292267,drop,drop,moderate
+amenity__Concierge,flag,amenity__EV Charging Stations,flag,0.5644581017006793,0.5644581017006793,292267,drop,drop,moderate
+amenity__Theatre/Media Center,flag,amenity__Soft Close Drawers,flag,0.5642495529612038,0.5642495529612038,292267,drop,drop,moderate
+amenity__Dry Cleaning / Laundry Service,flag,amenity__Theatre/Media Center,flag,0.5622938203900179,0.5622938203900179,292267,drop,drop,moderate
+amenity__On-Site Management,flag,amenity__Smoke Free,flag,0.5606759174754324,0.5606759174754324,292267,drop,drop,moderate
+nearest_cafes_m,number,banks_500m,number,-0.5605571151427631,0.5605571151427631,286844,keep,keep,moderate
+public_transport_1000m,number,nearest_hospitals_m,number,-0.5605272101292363,0.5605272101292363,286844,drop,drop,moderate
+nearest_restaurants_m,number,parks_1000m,number,-0.5604398304915653,0.5604398304915653,286844,keep,drop,moderate
+amenity__Guest Accomodations,flag,amenity__Emergency Maintenance,flag,0.5598989931865932,0.5598989931865932,292267,drop,drop,moderate
+amenity__Concierge,flag,amenity__Package Receiving,flag,0.5598126448154068,0.5598126448154068,292267,drop,drop,moderate
+restaurants_1000m,number,parks_500m,number,0.55974132234704,0.55974132234704,286844,keep,drop,moderate
+amenity__Door Attendant,flag,amenity__Efficient/Energy Star Appliances,flag,0.5595812179325832,0.5595812179325832,292267,drop,drop,moderate
+amenity__Pendant Lighting,flag,amenity__Accent/Track Lighting,flag,0.5588664890523407,0.5588664890523407,292267,drop,drop,moderate
+amenity__Golf Course,flag,amenity__Outdoor Kitchen,flag,0.5586033444807272,0.5586033444807272,292267,drop,drop,moderate
+cafes_500m,number,parks_500m,number,0.5584613889090355,0.5584613889090355,286844,keep,drop,moderate
+amenity__Tile/Concrete Floors,flag,amenity__Two Tone Cabinets,flag,0.558252302244753,0.558252302244753,292267,drop,drop,moderate
+amenity__Large Closets,flag,amenity__Gas NOT included in rent,flag,0.5579712141738763,0.5579712141738763,292267,drop,drop,moderate
+public_transport_1000m,number,convenience_stores_500m,number,0.5578341872552257,0.5578341872552257,286844,drop,drop,moderate
+amenity__Door Attendant,flag,amenity__Clubhouse or Communal Area,flag,0.5578066829573299,0.5578066829573299,292267,drop,drop,moderate
+atms_1500m,number,parks_500m,number,0.5568822272588719,0.5568822272588719,286844,keep,drop,moderate
+n_amenities,number,amenity__On-Site Management,flag,0.5566385792645893,0.5566385792645893,292267,keep,drop,moderate
+amenity__Elevator,flag,amenity__Business Center,flag,0.5566349666221664,0.5566349666221664,292267,keep,drop,moderate
+public_transport_500m,number,nearest_hospitals_m,number,-0.5560847452908383,0.5560847452908383,286844,keep,drop,moderate
+restaurants_500m,number,supermarkets_500m,number,0.5547082039292831,0.5547082039292831,286844,drop,drop,moderate
+amenity__Dry Cleaning / Laundry Service,flag,amenity__Recycling included in rent,flag,0.5544512707936629,0.5544512707936629,292267,drop,drop,moderate
+banks_500m,number,public_transport_1000m,number,0.5542943725465633,0.5542943725465633,286844,keep,drop,moderate
+parks_500m,number,pharmacies_1500m,number,0.554258140986094,0.554258140986094,286844,drop,drop,moderate
+amenity__Gym/Fitness Center,flag,amenity__On-Site Management,flag,0.5542328550243572,0.5542328550243572,292267,keep,drop,moderate
+banks_500m,number,pharmacies_1000m,number,0.5537801231758546,0.5537801231758546,286844,keep,drop,moderate
+amenity__Electricity NOT included in rent,flag,amenity__Large Closets,flag,0.5536476380653825,0.5536476380653825,292267,drop,drop,moderate
+amenity__Pet Care/Grooming,flag,amenity__Guest Accomodations,flag,0.5534042514602237,0.5534042514602237,292267,keep,drop,moderate
+supermarkets_1500m,number,nearest_supermarkets_m,number,-0.5531946890227329,0.5531946890227329,286844,drop,drop,moderate
+amenity__Concierge,flag,amenity__Efficient/Energy Star Appliances,flag,0.5530654207166631,0.5530654207166631,292267,drop,drop,moderate
+atms_1500m,number,banks_500m,number,0.5523919811426417,0.5523919811426417,286844,keep,keep,moderate
+amenity__Guest Accomodations,flag,amenity__Efficient/Energy Star Appliances,flag,0.5521417761140771,0.5521417761140771,292267,drop,drop,moderate
+amenity__Concierge,flag,amenity__Guest Accomodations,flag,0.5518547176525217,0.5518547176525217,292267,drop,drop,moderate
+amenity__Recycling included in rent,flag,amenity__EV Charging Stations,flag,0.5504056024682062,0.5504056024682062,292267,drop,drop,moderate
+nearest_banks_m,number,nearest_supermarkets_m,number,0.5492738727268174,0.5492738727268174,286844,drop,drop,moderate
+restaurants_1000m,number,nearest_supermarkets_m,number,-0.5485106011464395,0.5485106011464395,286844,keep,drop,moderate
+convenience_stores_1500m,number,nearest_pharmacies_m,number,-0.5484142868681195,0.5484142868681195,286844,keep,keep,moderate
+amenity__Business Center,flag,amenity__Guest Accomodations,flag,0.548300993069342,0.548300993069342,292267,drop,drop,moderate
+public_transport_500m,number,parks_1500m,number,0.5482174878608722,0.5482174878608722,286844,keep,keep,moderate
+nearest_cafes_m,number,parks_500m,number,-0.5474648455940041,0.5474648455940041,286844,keep,drop,moderate
+amenity__Pet Care/Grooming,flag,amenity__Business Center,flag,0.5474330076865593,0.5474330076865593,292267,keep,drop,moderate
+nearest_convenience_stores_m,number,convenience_stores_1000m,number,-0.5473807781059562,0.5473807781059562,286844,keep,keep,moderate
+parks_1500m,number,nearest_banks_m,number,-0.5470527733754564,0.5470527733754564,286844,keep,drop,moderate
+amenity__On-Site Management,flag,amenity__Recycling included in rent,flag,0.5465605664172525,0.5465605664172525,292267,drop,drop,moderate
+atms_500m,number,restaurants_500m,number,0.5457046369229733,0.5457046369229733,286844,keep,drop,moderate
+public_transport_1000m,number,longitude,number,0.5453561301718104,0.5453561301718104,286844,drop,drop,moderate
+amenity__Guest Accomodations,flag,amenity__Package Receiving,flag,0.5453189968030017,0.5453189968030017,292267,drop,drop,moderate
+top_down_address1_count,number,year_built,number,0.5444640475972313,0.5444640475972313,202827,keep,keep,moderate
+amenity__Guest Accomodations,flag,amenity__Coffee Bar,flag,0.5443110891352988,0.5443110891352988,292267,drop,drop,moderate
+year_built,number,top_down_community_count,number,0.5442499554034569,0.5442499554034569,202827,keep,keep,moderate
+pharmacies_1500m,number,nearest_supermarkets_m,number,-0.5436323614043185,0.5436323614043185,286844,drop,drop,moderate
+amenity__Two Tone Cabinets,flag,amenity__Housekeeping Available,flag,0.5436121314136474,0.5436121314136474,292267,drop,drop,moderate
+public_transport_1000m,number,nearest_banks_m,number,-0.5434625971133353,0.5434625971133353,286844,drop,drop,moderate
+amenity__Walk-in Shower,flag,amenity__Accent/Track Lighting,flag,0.5433389733272284,0.5433389733272284,292267,drop,drop,moderate
+public_transport_500m,number,banks_500m,number,0.5431991503171297,0.5431991503171297,286844,keep,keep,moderate
+amenity__Clubhouse or Communal Area,flag,amenity__Recycling included in rent,flag,0.5428753412389886,0.5428753412389886,292267,drop,drop,moderate
+convenience_stores_1000m,number,parks_1000m,number,0.5427578063770356,0.5427578063770356,286844,keep,drop,moderate
+cafes_500m,number,nearest_supermarkets_m,number,-0.5421495158657254,0.5421495158657254,286844,keep,drop,moderate
+amenity__Dry Cleaning / Laundry Service,flag,amenity__Emergency Maintenance,flag,0.5420523251101672,0.5420523251101672,292267,drop,drop,moderate
+amenity__Smoke Free,flag,amenity__Emergency Maintenance,flag,0.5417582105337677,0.5417582105337677,292267,drop,drop,moderate
+amenity__On-Site Management,flag,amenity__Concierge,flag,0.5417059501548386,0.5417059501548386,292267,drop,drop,moderate
+restaurants_1000m,number,convenience_stores_500m,number,0.5416696929491452,0.5416696929491452,286844,keep,drop,moderate
+public_transport_1500m,number,banks_500m,number,0.5409126554240434,0.5409126554240434,286844,keep,keep,moderate
+amenity__Package Receiving,flag,amenity__Bike Storage,flag,0.540485726366763,0.540485726366763,292267,drop,drop,moderate
+amenity__On-Site Management,flag,amenity__Bike Storage,flag,0.5401393780894073,0.5401393780894073,292267,drop,drop,moderate
+amenity__Concierge,flag,amenity__Bike Storage,flag,0.5399883896600849,0.5399883896600849,292267,drop,drop,moderate
+amenity__Efficient/Energy Star Appliances,flag,amenity__Housekeeping Available,flag,0.5398010020071836,0.5398010020071836,292267,drop,drop,moderate
+nearest_banks_m,number,pharmacies_1000m,number,-0.539719676021444,0.539719676021444,286844,drop,drop,moderate
+amenity__Clubhouse or Communal Area,flag,amenity__Billiards/Game Room,flag,0.539205752470633,0.539205752470633,292267,drop,drop,moderate
+restaurants_500m,number,parks_500m,number,0.5390861964791517,0.5390861964791517,286844,drop,drop,moderate
+amenity__Smoke Free,flag,amenity__Bike Storage,flag,0.5390412100372546,0.5390412100372546,292267,drop,drop,moderate
+n_photos,number,amenity__Swimming Pool,flag,0.5389137406816673,0.5389137406816673,285073,keep,keep,moderate
+public_transport_1000m,number,hospitals_1500m,number,0.5383533263899981,0.5383533263899981,286844,drop,drop,moderate
+amenity__Elevator,flag,amenity__Gym/Fitness Center,flag,0.5380548792513364,0.5380548792513364,292267,keep,keep,moderate
+amenity__Guest Accomodations,flag,amenity__Clubhouse or Communal Area,flag,0.5379176754321731,0.5379176754321731,292267,drop,drop,moderate
+n_photos,number,amenity__Gym/Fitness Center,flag,0.537083646925207,0.537083646925207,285073,keep,keep,moderate
+restaurants_1500m,number,nearest_supermarkets_m,number,-0.5367828652962137,0.5367828652962137,286844,drop,drop,moderate
+convenience_stores_1000m,number,nearest_pharmacies_m,number,-0.5367808834893316,0.5367808834893316,286844,keep,keep,moderate
+public_transport_1000m,number,nearest_supermarkets_m,number,-0.5366836431807449,0.5366836431807449,286844,drop,drop,moderate
+public_transport_500m,number,parks_1000m,number,0.5364656582646028,0.5364656582646028,286844,keep,drop,moderate
+amenity__Extra Storage,flag,amenity__Business Center,flag,0.5362530950510923,0.5362530950510923,292267,keep,drop,moderate
+top_down_community_count,number,amenity__Swimming Pool,flag,0.5361938301893399,0.5361938301893399,292267,keep,keep,moderate
+nearest_banks_m,number,supermarkets_1000m,number,-0.5360999306851197,0.5360999306851197,286844,drop,drop,moderate
+nearest_atms_m,number,nearest_banks_m,number,0.536017151564517,0.536017151564517,286844,keep,drop,moderate
+cafes_1500m,number,nearest_supermarkets_m,number,-0.5359886500036325,0.5359886500036325,286844,drop,drop,moderate
+cafes_1000m,number,nearest_supermarkets_m,number,-0.5354246583591444,0.5354246583591444,286844,drop,drop,moderate
+dist_downtown_km,number,longitude,number,-0.535265385583801,0.535265385583801,300000,keep,drop,moderate
+nearest_restaurants_m,number,atms_1000m,number,-0.5351921396383597,0.5351921396383597,286844,keep,drop,moderate
+parks_1000m,number,pharmacies_1000m,number,0.534532960850652,0.534532960850652,286844,drop,drop,moderate
+atms_500m,number,cafes_1000m,number,0.5344720367889829,0.5344720367889829,286844,keep,drop,moderate
+amenity__Business Center,flag,amenity__Billiards/Game Room,flag,0.5339342311039318,0.5339342311039318,292267,drop,drop,moderate
+amenity__EV Charging Stations,flag,amenity__Green/LEED Building,flag,0.533676258555663,0.533676258555663,292267,drop,drop,moderate
+amenity__Pet Care/Grooming,flag,amenity__Efficient/Energy Star Appliances,flag,0.5336109675872249,0.5336109675872249,292267,keep,drop,moderate
+top_down_address1_count,number,cafes_1000m,number,0.5335526666617365,0.5335526666617365,286844,keep,drop,moderate
+nearest_cafes_m,number,nearest_public_transport_m,number,0.5335200801508133,0.5335200801508133,286844,keep,keep,moderate
+amenity__Concierge,flag,amenity__Smoke Free,flag,0.5326949659851576,0.5326949659851576,292267,drop,drop,moderate
+amenity__Pet Care/Grooming,flag,amenity__Clubhouse or Communal Area,flag,0.5318248385724756,0.5318248385724756,292267,keep,drop,moderate
+amenity__Door Attendant,flag,amenity__Package Receiving,flag,0.5317561876471141,0.5317561876471141,292267,drop,drop,moderate
+amenity__Pet Restrictions May Apply,flag,amenity__12 Month Lease or Longer,flag,-0.5316625445686257,0.5316625445686257,292267,keep,drop,moderate
+amenity__Garage or Covered Parking,flag,amenity__Business Center,flag,0.5313841078826654,0.5313841078826654,292267,keep,drop,moderate
+parks_1500m,number,pharmacies_1000m,number,0.5308602235793847,0.5308602235793847,286844,keep,drop,moderate
+amenity__Guest Accomodations,flag,amenity__Green/LEED Building,flag,0.5306573731618157,0.5306573731618157,292267,drop,drop,moderate
+nearest_banks_m,number,supermarkets_1500m,number,-0.5297907957563358,0.5297907957563358,286844,drop,drop,moderate
+amenity__Door Attendant,flag,amenity__Smoke Free,flag,0.5296194363909295,0.5296194363909295,292267,drop,drop,moderate
+amenity__Elevator,flag,amenity__Clubhouse or Communal Area,flag,0.5290897461446165,0.5290897461446165,292267,keep,drop,moderate
+parks_1500m,number,banks_500m,number,0.5289300262236546,0.5289300262236546,286844,keep,keep,moderate
+top_down_address1_count,number,cafes_1500m,number,0.5288696159771907,0.5288696159771907,286844,keep,drop,moderate
+amenity__Swimming Pool,flag,amenity__Business Center,flag,0.528095323177581,0.528095323177581,292267,keep,drop,moderate
+n_photos,number,amenity__Business Center,flag,0.5276705809591088,0.5276705809591088,285073,keep,drop,moderate
+amenity__No-Step or Ramped Entry,flag,amenity__Green/LEED Building,flag,0.5276246479038411,0.5276246479038411,292267,drop,drop,moderate
+restaurants_1000m,number,atms_500m,number,0.5275602991290301,0.5275602991290301,286844,keep,keep,moderate
+atms_500m,number,cafes_1500m,number,0.5270348481816368,0.5270348481816368,286844,keep,drop,moderate
+restaurants_1500m,number,convenience_stores_500m,number,0.5267622116581853,0.5267622116581853,286844,drop,drop,moderate
+pharmacies_1000m,number,nearest_supermarkets_m,number,-0.5266695102992905,0.5266695102992905,286844,drop,drop,moderate
+full_baths,number,bedrooms,number,0.5265680920843463,0.5265680920843463,299914,keep,keep,moderate
+nearest_hospitals_m,number,hospitals_500m,number,-0.5265306434021322,0.5265306434021322,286844,drop,drop,moderate
+amenity__Door Attendant,flag,amenity__Green/LEED Building,flag,0.5262758988438171,0.5262758988438171,292267,drop,drop,moderate
+banks_500m,number,supermarkets_1000m,number,0.5253828490031136,0.5253828490031136,286844,keep,drop,moderate
+public_transport_1500m,number,nearest_banks_m,number,-0.5253194902209282,0.5253194902209282,286844,keep,drop,moderate
+amenity__Emergency Maintenance,flag,amenity__EV Charging Stations,flag,0.5245109403444383,0.5245109403444383,292267,drop,drop,moderate
+amenity__Coffee Bar,flag,amenity__Efficient/Energy Star Appliances,flag,0.5244773491649453,0.5244773491649453,292267,drop,drop,moderate
+nearest_atms_m,number,banks_500m,number,-0.5243739564111618,0.5243739564111618,286844,keep,keep,moderate
+atms_500m,number,restaurants_1500m,number,0.5243183250609693,0.5243183250609693,286844,keep,drop,moderate
+convenience_stores_1500m,number,nearest_banks_m,number,-0.5231813601120893,0.5231813601120893,286844,keep,drop,moderate
+amenity__Business Center,flag,amenity__EV Charging Stations,flag,0.5231509048898648,0.5231509048898648,292267,drop,drop,moderate
+top_down_address1_count,number,restaurants_1500m,number,0.5223311801870434,0.5223311801870434,286844,keep,drop,moderate
+convenience_stores_1000m,number,nearest_banks_m,number,-0.5222005559338502,0.5222005559338502,286844,keep,drop,moderate
+amenity__Coffee Bar,flag,amenity__Housekeeping Available,flag,0.5211305496749226,0.5211305496749226,292267,drop,drop,moderate
+amenity__Small Dogs OK,flag,amenity__No Small Dogs Allowed,flag,-0.5210527485394277,0.5210527485394277,292267,drop,drop,moderate
+public_transport_500m,number,hospitals_1500m,number,0.5205729271329979,0.5205729271329979,286844,keep,drop,moderate
+amenity__Concierge,flag,amenity__Housekeeping Available,flag,0.5204015983402951,0.5204015983402951,292267,drop,drop,moderate
+convenience_stores_500m,number,pharmacies_1500m,number,0.5203642540141534,0.5203642540141534,286844,drop,drop,moderate
+amenity__On-Site Management,flag,amenity__Emergency Maintenance,flag,0.5201204871977759,0.5201204871977759,292267,drop,drop,moderate
+nearest_pharmacies_m,number,nearest_banks_m,number,0.5198710755752126,0.5198710755752126,286844,keep,drop,moderate
+nearest_cafes_m,number,pharmacies_500m,number,-0.5194237551975495,0.5194237551975495,286844,keep,drop,moderate
+amenity__Trails,flag,amenity__Theatre/Media Center,flag,0.5194199253073831,0.5194199253073831,292267,drop,drop,moderate
+top_down_community_count,number,amenity__Gym/Fitness Center,flag,0.5192413048473448,0.5192413048473448,292267,keep,keep,moderate
+amenity__Trash service included in rent,flag,amenity__Heat NOT included in rent,flag,0.5190797340610984,0.5190797340610984,292267,keep,drop,moderate
+convenience_stores_1000m,number,banks_500m,number,0.5189600666765526,0.5189600666765526,286844,keep,keep,moderate
+atms_1500m,number,nearest_banks_m,number,-0.5188940597371118,0.5188940597371118,286844,keep,drop,moderate
+amenity__Lake/Pond/Beach,flag,amenity__Billiards/Game Room,flag,0.5187795299301904,0.5187795299301904,292267,drop,drop,moderate
+amenity__Online Payment,flag,amenity__Tenant Portal,flag,0.518456027853329,0.518456027853329,292267,drop,drop,moderate
+top_down_address1_count,number,restaurants_1000m,number,0.5181592345615222,0.5181592345615222,286844,keep,keep,moderate
+public_transport_500m,number,nearest_convenience_stores_m,number,-0.5178969067806184,0.5178969067806184,286844,keep,keep,moderate
+dist_downtown_km,number,nearest_public_transport_m,number,0.5178787373812693,0.5178787373812693,286844,keep,keep,moderate
+nearest_restaurants_m,number,nearest_convenience_stores_m,number,0.5173394335104442,0.5173394335104442,286844,keep,keep,moderate
+amenity__Housekeeping Available,flag,amenity__Green/LEED Building,flag,0.5173303513097207,0.5173303513097207,292267,drop,drop,moderate
+amenity__Recycling included in rent,flag,amenity__Theatre/Media Center,flag,0.5171028048379103,0.5171028048379103,292267,drop,drop,moderate
+amenity__Smoke Free,flag,amenity__Coffee Bar,flag,0.5170213560874485,0.5170213560874485,292267,drop,drop,moderate
+nearest_restaurants_m,number,nearest_supermarkets_m,number,0.5167422407969856,0.5167422407969856,286844,keep,drop,moderate
+amenity__Clubhouse or Communal Area,flag,amenity__EV Charging Stations,flag,0.5166779928260499,0.5166779928260499,292267,drop,drop,moderate
+nearest_parks_m,number,parks_1000m,number,-0.5164848113070766,0.5164848113070766,286844,keep,drop,moderate
+nearest_cafes_m,number,nearest_supermarkets_m,number,0.5163853147832084,0.5163853147832084,286844,keep,drop,moderate
+amenity__Theatre/Media Center,flag,amenity__EV Charging Stations,flag,0.5149753917610234,0.5149753917610234,292267,drop,drop,moderate
+parks_1000m,number,nearest_banks_m,number,-0.5146661703658194,0.5146661703658194,286844,drop,drop,moderate
+parks_500m,number,supermarkets_1000m,number,0.5137370964402184,0.5137370964402184,286844,drop,drop,moderate
+amenity__Small Dogs OK,flag,amenity__No Medium Dogs Allowed,flag,-0.5130135628495366,0.5130135628495366,292267,drop,drop,moderate
+amenity__Yard care included in rent,flag,amenity__Snow Removal included in rent,flag,0.5127910547365508,0.5127910547365508,292267,drop,drop,moderate
+amenity__Pet Care/Grooming,flag,amenity__Emergency Maintenance,flag,0.5126086312197008,0.5126086312197008,292267,keep,drop,moderate
+amenity__Lake/Pond/Beach,flag,amenity__Efficient/Energy Star Appliances,flag,0.5126043329428801,0.5126043329428801,292267,drop,drop,moderate
+n_amenities,number,amenity__Gym/Fitness Center,flag,0.5124633354675306,0.5124633354675306,292267,keep,keep,moderate
+amenity__Clubhouse or Communal Area,flag,amenity__Emergency Maintenance,flag,0.5123338261339027,0.5123338261339027,292267,drop,drop,moderate
+top_down_address1_count,number,banks_1500m,number,0.5115466454783476,0.5115466454783476,286844,keep,keep,moderate
+nearest_pharmacies_m,number,atms_1000m,number,-0.511154973514973,0.511154973514973,286844,keep,drop,moderate
+amenity__Concierge,flag,amenity__Green/LEED Building,flag,0.5110579052247014,0.5110579052247014,292267,drop,drop,moderate
+parks_500m,number,atms_1000m,number,0.5100872762413294,0.5100872762413294,286844,drop,drop,moderate
+amenity__Emergency Maintenance,flag,amenity__Theatre/Media Center,flag,0.5100637078540368,0.5100637078540368,292267,drop,drop,moderate
+top_down_address1_count,number,atms_1500m,number,0.5098307379358921,0.5098307379358921,286844,keep,keep,moderate
+amenity__Large Dogs OK,flag,amenity__Medium Dogs OK,flag,0.5096291875818917,0.5096291875818917,292267,keep,drop,moderate
+top_down_address1_count,number,amenity__Gym/Fitness Center,flag,0.50962541650752,0.50962541650752,292267,keep,keep,moderate
+hospitals_1000m,number,hospitals_500m,number,0.5094943598023636,0.5094943598023636,286844,drop,drop,moderate
+banks_500m,number,atms_1000m,number,0.5093778286986909,0.5093778286986909,286844,keep,drop,moderate
+supermarkets_1500m,number,pharmacies_500m,number,0.5093201689064499,0.5093201689064499,286844,drop,drop,moderate
+top_down_address1_count,number,cafes_500m,number,0.5090176348936807,0.5090176348936807,286844,keep,keep,moderate
+amenity__Coffee Bar,flag,amenity__Theatre/Media Center,flag,0.5087905962036442,0.5087905962036442,292267,drop,drop,moderate
+amenity__Clubhouse or Communal Area,flag,amenity__Deck/Porch/Patio,flag,0.508767282282408,0.508767282282408,292267,drop,drop,moderate
+amenity__Pet Care/Grooming,flag,amenity__Recycling included in rent,flag,0.5087660976756916,0.5087660976756916,292267,keep,drop,moderate
+public_transport_1500m,number,parks_500m,number,0.5076853519639353,0.5076853519639353,286844,keep,drop,moderate
+public_transport_1500m,number,convenience_stores_500m,number,0.507076621960272,0.507076621960272,286844,keep,drop,moderate
+cafes_1500m,number,longitude,number,0.5070391352146048,0.5070391352146048,286844,drop,drop,moderate
+n_amenities,number,amenity__Clubhouse or Communal Area,flag,0.5069096228103191,0.5069096228103191,292267,keep,drop,moderate
+convenience_stores_500m,number,pharmacies_1000m,number,0.5067570307162512,0.5067570307162512,286844,drop,drop,moderate
+listing_year,number,amenity__12 Month Lease or Longer,flag,-0.5064020164980945,0.5064020164980945,292267,keep,drop,moderate
+amenity__No Other Pets Allowed,flag,amenity__No Medium Dogs Allowed,flag,0.5060421657473254,0.5060421657473254,292267,drop,drop,moderate
+banks_1500m,number,atms_500m,number,0.5058833852172813,0.5058833852172813,286844,keep,keep,moderate
+banks_1500m,number,pharmacies_500m,number,0.5053159635628286,0.5053159635628286,286844,keep,drop,moderate
+cafes_500m,number,convenience_stores_500m,number,0.5048542169406479,0.5048542169406479,286844,keep,drop,moderate
+cafes_1000m,number,longitude,number,0.5047173457307583,0.5047173457307583,286844,drop,drop,moderate
+nearest_pharmacies_m,number,banks_500m,number,-0.5045905255845928,0.5045905255845928,286844,keep,keep,moderate
+restaurants_1500m,number,longitude,number,0.5043792606188725,0.5043792606188725,286844,drop,drop,moderate
+amenity__Elevator,flag,amenity__Door Attendant,flag,0.504146252410673,0.504146252410673,292267,keep,drop,moderate
+n_photos,number,n_amenities,number,0.5037985752664211,0.5037985752664211,285073,keep,keep,moderate
+amenity__Wine Storage,flag,amenity__Accent/Track Lighting,flag,0.5035017999534266,0.5035017999534266,292267,drop,drop,moderate
+banks_1000m,number,pharmacies_500m,number,0.5032246630567155,0.5032246630567155,286844,drop,drop,moderate
+top_down_address1_count,number,dist_downtown_km,number,-0.5028855360555583,0.5028855360555583,300000,keep,keep,moderate
+amenity__Lake/Pond/Beach,flag,amenity__Housekeeping Available,flag,0.5028800558007211,0.5028800558007211,292267,drop,drop,moderate
+amenity__Concierge,flag,amenity__Backsplash,flag,0.5026199249562019,0.5026199249562019,292267,drop,drop,moderate
+banks_500m,number,supermarkets_1500m,number,0.5022236857191519,0.5022236857191519,286844,keep,drop,moderate
+nearest_atms_m,number,parks_500m,number,-0.5018026446379985,0.5018026446379985,286844,keep,drop,moderate
+cafes_1000m,number,convenience_stores_500m,number,0.5017761450292182,0.5017761450292182,286844,drop,drop,moderate
+cafes_1500m,number,convenience_stores_500m,number,0.5014952195822296,0.5014952195822296,286844,drop,drop,moderate
+amenity__Dry Cleaning / Laundry Service,flag,amenity__Lake/Pond/Beach,flag,0.501339272905629,0.501339272905629,292267,drop,drop,moderate
+amenity__Smoke Free,flag,amenity__Package Receiving,flag,0.5013182488442001,0.5013182488442001,292267,drop,drop,moderate
+amenity__Dry Cleaning / Laundry Service,flag,amenity__Clubhouse or Communal Area,flag,0.5009771339247785,0.5009771339247785,292267,drop,drop,moderate
+amenity__Extra Storage,flag,amenity__Package Receiving,flag,0.5008795120310225,0.5008795120310225,292267,keep,drop,moderate
+public_transport_1500m,number,nearest_hospitals_m,number,-0.5004398468003819,0.5004398468003819,286844,keep,drop,moderate
+n_photos,number,top_down_community_count,number,0.5004212052251372,0.5004212052251372,292221,keep,keep,moderate
+banks_1000m,number,nearest_supermarkets_m,number,-0.5001762067078461,0.5001762067078461,286844,drop,drop,moderate
+amenity__Gym/Fitness Center,flag,amenity__Swimming Pool,flag,0.5001159478630455,0.5001159478630455,292267,keep,keep,moderate
+n_amenities,number,amenity__Deck/Porch/Patio,flag,0.5000965953724275,0.5000965953724275,292267,keep,drop,moderate

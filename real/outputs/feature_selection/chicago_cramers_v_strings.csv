@@ -1,0 +1,6 @@
+variable,address_zip,address_city,uru_type,address_type,address_state
+address_zip,1.0000,0.8888,0.3333,0.4950,0.9994
+address_city,0.8888,1.0000,0.3545,0.5913,0.9993
+uru_type,0.3333,0.3545,1.0000,0.7727,0.1211
+address_type,0.4950,0.5913,0.7727,1.0000,0.1192
+address_state,0.9994,0.9993,0.1211,0.1192,1.0000
