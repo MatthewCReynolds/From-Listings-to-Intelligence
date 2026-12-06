@@ -91,9 +91,12 @@ def build_dataset(with_income=True, with_comps=False):
         # Plain strings with NaN kept as NaN: SimpleImputer does not recognise pandas' pd.NA.
         df[c] = df[c].map(lambda v: str(v) if pd.notna(v) else np.nan).astype(object)
     amenities = select_amenities(df, train, tag_cols)
+    # A missing amenity flag counts as "not listed" (0) for every model and every version.
     df[amenities] = df[amenities].fillna(0)
     data = ComparisonData(df, train, cal, test, list(map_cols), list(tag_cols), amenities, has_income, with_comps)
-    print(f"Features: {len(data.features)} base ({len(amenities)} amenities, {len(map_cols)} map); income available: {has_income}")
+    base_count = len(data.features) - (len(COMP_COLS) if with_comps else 0)
+    comp_note = f", {len(COMP_COLS)} comp features" if with_comps else ""
+    print(f"Features: {base_count} base ({len(amenities)} amenities, {len(map_cols)} map{comp_note}); income available: {has_income}")
     return data
 
 
@@ -130,35 +133,35 @@ def model_specs(data, max_epochs=100, batch_size=256):
     ohe, ordinal, positions = build_preprocessors(data.amenities, data.map_cols, False)
     label = "297 features"
     specs.extend([
-        {"name": f"Ridge, tuned ({label})", "owner": "Matthew", "kind": "ridge", "pre": ohe, "income": False,
+        {"name": f"Ridge, tuned ({label})", "kind": "ridge", "pre": ohe, "income": False,
          "estimator": Ridge(alpha=27.502534549448693, fit_intercept=True)},
-        {"name": f"Decision tree, tuned ({label})", "owner": "Matthew", "kind": "tree", "pre": ohe, "income": False,
+        {"name": f"Decision tree, tuned ({label})", "kind": "tree", "pre": ohe, "income": False,
          "estimator": DecisionTreeRegressor(max_depth=25, max_features=None, min_samples_leaf=6, min_samples_split=2, random_state=710)},
-        {"name": f"Random forest, tuned ({label})", "owner": "Matthew", "kind": "forest", "pre": ohe, "income": False,
+        {"name": f"Random forest, tuned ({label})", "kind": "forest", "pre": ohe, "income": False,
          "estimator": RandomForestRegressor(n_estimators=206, max_depth=20, max_features=.5, min_samples_leaf=4, min_samples_split=11, random_state=710, n_jobs=-1)},
-        {"name": f"Gradient boosting, tuned ({label})", "owner": "Matthew", "kind": "boost", "pre": ordinal, "income": False,
+        {"name": f"Gradient boosting, tuned ({label})", "kind": "boost", "pre": ordinal, "income": False,
          "estimator": HistGradientBoostingRegressor(learning_rate=.1098817199798199, max_iter=475, max_leaf_nodes=47,
               min_samples_leaf=55, l2_regularization=.0019513910359888207, random_state=710, categorical_features=positions)},
-        {"name": f"Neural network 256-128-64 ({label})", "owner": "Maria", "kind": "nn", "income": False, "max_epochs": max_epochs, "batch_size": batch_size},
+        {"name": f"Neural network 256-128-64 ({label})", "kind": "nn", "income": False, "max_epochs": max_epochs, "batch_size": batch_size},
     ])
     if data.has_comps:
         cohe, cordinal, cpositions = build_preprocessors(data.amenities, data.map_cols, False, COMP_COLS)
         specs.extend([
-            {"name": "Phase 1 gradient boosting (34 variables + comps)", "owner": "Viviana", "kind": "phase1", "income": False, "comps": True},
-            {"name": "Gradient boosting, tuned (297 features + comps)", "owner": "Matthew", "kind": "boost", "pre": cordinal, "income": False, "comps": True,
+            {"name": "Phase 1 gradient boosting (34 variables + comps)", "kind": "phase1", "income": False, "comps": True},
+            {"name": "Gradient boosting, tuned (297 features + comps)", "kind": "boost", "pre": cordinal, "income": False, "comps": True,
              "estimator": HistGradientBoostingRegressor(learning_rate=.1098817199798199, max_iter=475, max_leaf_nodes=47, min_samples_leaf=55, l2_regularization=.0019513910359888207, random_state=710, categorical_features=cpositions)},
-            {"name": "Neural network 256-128-64 (297 features + comps)", "owner": "Maria", "kind": "nn", "income": False, "comps": True, "max_epochs": max_epochs, "batch_size": batch_size},
+            {"name": "Neural network 256-128-64 (297 features + comps)", "kind": "nn", "income": False, "comps": True, "max_epochs": max_epochs, "batch_size": batch_size},
         ])
     if data.has_income:
         ohe, ordinal, positions = build_preprocessors(data.amenities, data.map_cols, True)
         label = "297 features + income"
         specs += [
-            {"name": f"Random forest, tuned ({label})", "owner": "Matthew", "kind": "forest", "pre": ohe, "income": True,
+            {"name": f"Random forest, tuned ({label})", "kind": "forest", "pre": ohe, "income": True,
              "estimator": RandomForestRegressor(n_estimators=206, max_depth=20, max_features=.5, min_samples_leaf=4, min_samples_split=11, random_state=710, n_jobs=-1)},
-            {"name": f"Gradient boosting, tuned ({label})", "owner": "Matthew", "kind": "boost", "pre": ordinal, "income": True,
+            {"name": f"Gradient boosting, tuned ({label})", "kind": "boost", "pre": ordinal, "income": True,
              "estimator": HistGradientBoostingRegressor(learning_rate=.1098817199798199, max_iter=475, max_leaf_nodes=47,
               min_samples_leaf=55, l2_regularization=.0019513910359888207, random_state=710, categorical_features=positions)},
-            {"name": f"Neural network 256-128-64 ({label})", "owner": "Maria", "kind": "nn", "income": True, "max_epochs": max_epochs, "batch_size": batch_size},
+            {"name": f"Neural network 256-128-64 ({label})", "kind": "nn", "income": True, "max_epochs": max_epochs, "batch_size": batch_size},
         ]
     return specs
 
@@ -321,4 +324,4 @@ def score_model(spec, predictions):
         notes = "settings tuned on the units-hidden split (nb 08); not re-tuned on the benchmark"
     if spec.get("comps"):
         notes += "; comp features from 6-month snapshots, train buildings only"
-    return benchmark.score(predictions, spec["name"], owner=spec.get("owner", ""), notes=notes)
+    return benchmark.score(predictions, spec["name"], notes=notes)

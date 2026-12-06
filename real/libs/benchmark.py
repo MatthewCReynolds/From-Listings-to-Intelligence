@@ -61,7 +61,8 @@ def _slug(value):
     return re.sub(r"[^a-z0-9]+", "-", str(value).strip().lower()).strip("-") or "model"
 
 
-def score(predictions, model, owner="", notes="", allow_partial=False):
+def score(predictions, model, family="", variables="", comps="", val_predictions=None,
+          notes="", allow_partial=False):
     if isinstance(predictions, (str, bytes)) or hasattr(predictions, "__fspath__"):
         predictions = pd.read_csv(predictions)
     p = predictions.copy()
@@ -87,11 +88,34 @@ def score(predictions, model, owner="", notes="", allow_partial=False):
     err = actual["predicted_rent"] - actual["rent_amount"]
     ape = err.abs() / actual["rent_amount"]
     comps_path = BENCH / COMPS_FILE
-    comps = pd.read_csv(comps_path) if comps_path.exists() else pd.DataFrame(columns=["listing_id", "comp_baseline"])
-    common = actual.merge(comps, on="listing_id", how="inner")
+    comp_frame = pd.read_csv(comps_path) if comps_path.exists() else pd.DataFrame(columns=["listing_id", "comp_baseline"])
+    common = actual.merge(comp_frame, on="listing_id", how="inner")
     total_ss = float(np.sum((actual["rent_amount"] - actual["rent_amount"].mean()) ** 2))
     r2 = float(1 - np.sum(err ** 2) / total_ss) if total_ss > 0 else np.nan
-    row = {"model": model, "owner": owner, "notes": notes,
+    val_mdape = np.nan
+    if val_predictions is not None:
+        if isinstance(val_predictions, (str, bytes)) or hasattr(val_predictions, "__fspath__"):
+            val_predictions = pd.read_csv(val_predictions)
+        vp = val_predictions.copy()
+        if not required.issubset(vp):
+            raise ValueError("validation predictions must contain listing_id and predicted_rent columns")
+        cal = load_cal()
+        if vp.listing_id.duplicated().any():
+            raise ValueError("validation predictions contain duplicated listing_id values")
+        if (~vp.listing_id.isin(cal.listing_id)).any():
+            raise ValueError("validation predictions contain listing IDs that are not validation listings")
+        if not cal.listing_id.isin(vp.listing_id).all():
+            raise ValueError("validation predictions are missing validation listings")
+        vp["predicted_rent"] = pd.to_numeric(vp.predicted_rent, errors="coerce")
+        if vp.predicted_rent.isna().any() or (~np.isfinite(vp.predicted_rent)).any() or (vp.predicted_rent <= 0).any():
+            raise ValueError("every validation predicted_rent must be a finite positive number")
+        va = cal.merge(vp, on="listing_id", how="inner", validate="one_to_one")
+        val_mdape = float((va.predicted_rent.sub(va.rent_amount).abs() / va.rent_amount).median() * 100)
+        validation_dir = BENCH / "validation"
+        validation_dir.mkdir(parents=True, exist_ok=True)
+        vp.to_csv(validation_dir / f"{_slug(model)}.csv", index=False)
+    row = {"model": model, "family": family, "variables": variables, "comps": comps,
+           "val_mdape": val_mdape, "notes": notes,
            "n_scored": len(actual), "coverage": 100 * len(actual) / len(test),
            "mdape": 100 * ape.median(), "mae": float(err.abs().mean()),
            "rmse": float(np.sqrt(np.mean(err ** 2))),
@@ -111,5 +135,10 @@ def score(predictions, model, owner="", notes="", allow_partial=False):
     leaderboard = BENCH / "leaderboard.csv"
     old = pd.read_csv(leaderboard) if leaderboard.exists() else pd.DataFrame()
     old = old[old["model"].ne(model)] if "model" in old else old
-    pd.concat([old, pd.DataFrame([row])], ignore_index=True).sort_values("mdape").to_csv(leaderboard, index=False)
+    result = pd.concat([old, pd.DataFrame([row])], ignore_index=True)
+    if "owner" in result:
+        result = result.drop(columns="owner")
+    preferred = ["model", "family", "variables", "comps", "val_mdape"]
+    result = result[preferred + [c for c in result.columns if c not in preferred]]
+    result.sort_values("mdape").to_csv(leaderboard, index=False)
     return row

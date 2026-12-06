@@ -26,7 +26,7 @@ mask = train_mask(df)
 test = load_test()
 # Fit and tune using df.loc[mask]; predict every test listing.
 predictions = ...  # DataFrame with listing_id and predicted_rent
-row = score(predictions, "My model", owner="Your name", notes="Settings")
+row = score(predictions, "My model", family="Other runs", notes="Settings")
 ```
 
 ## Use without our code
@@ -35,7 +35,24 @@ Read `chicago_split_buildings.csv`, join by `community_id`, and train on marked 
 
 ## Leaderboard columns
 
-`model` and `owner` identify the entry; `notes` records settings. `n_scored` and `coverage` show scored count and share of the full test. `mdape` is median absolute percentage error; `mae` and `rmse` are dollar errors; `r2` is coefficient of determination; `within_10` is the share within 10% error. `mdape_with_comps` evaluates the model on the subset with comp estimates. `mdape_0`, `mdape_1`, `mdape_2`, `mdape_3`, and `mdape_4plus` are MdAPE by bedroom count. `scored_at` is the scoring date. Percent metrics are expressed as percentages.
+`model`, `family`, `variables`, and `comps` identify the entry; `val_mdape` is validation MdAPE. The files and code call validation rows `cal`. `notes` records settings. `n_scored` and `coverage` show scored count and share of the full test. `mdape` is median absolute percentage error; `mae` and `rmse` are dollar errors; `r2` is coefficient of determination; `within_10` is the share within 10% error. `mdape_with_comps` evaluates the model on the subset with comp estimates. `mdape_0`, `mdape_1`, `mdape_2`, `mdape_3`, and `mdape_4plus` are MdAPE by bedroom count. `scored_at` is the scoring date. Percent metrics are expressed as percentages.
+
+## Model notebook outputs
+
+Notebook 13 and its copies use `libs.training.run_grid` to save test predictions under `predictions/`, validation predictions under `validation/`, and grouped permutation importance under `importance/`. The `score` call accepts both test and validation frames:
+
+```python
+from libs.training import run_grid
+
+def fit(train, y_train, val, y_val, cols):
+    # Fit preprocessing and model using train and y_train only.
+    # Validation may be used for early stopping. Return predict(frame).
+    ...
+
+results = run_grid(FAMILY, fit, data, rerun=RERUN)
+```
+
+`fit` receives DataFrames containing exactly `cols["numbers"] + cols["strings"]`; rent targets are NumPy arrays. Predictions are clipped to $100.
 
 ## Prepared data coverage
 

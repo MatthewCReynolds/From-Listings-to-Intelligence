@@ -105,7 +105,7 @@ def pick_examples(test_rows, predicted):
     return pd.DataFrame(chosen)[["community_name","address_city","bedrooms","full_baths","square_feet","year_built","comp_baseline","comp_n","comp_mean_miles","predicted","actual","error %"]].reset_index(drop=True)
 
 
-def plot_importance(table, output_dir=None):
+def plot_importance(table, output_dir=None, filename="chicago_feature_groups.png", title=None):
     import matplotlib.pyplot as plt
     dest=Path(output_dir or OUTPUTS/"model_comparison"); dest.mkdir(parents=True,exist_ok=True)
     t=table.sort_values("mdape_increase_pp")
@@ -113,8 +113,8 @@ def plot_importance(table, output_dir=None):
     bars=ax.barh(t.group,t.mdape_increase_pp,color="#3977a8")
     ax.bar_label(bars,fmt="%.2f",padding=3); ax.set_xlabel("MdAPE increase (percentage points)")
     ax.set_xlim(0, max(t.mdape_increase_pp.max(), 0) * 1.15 or 1)
-    ax.set_title("How much the error grows when a feature group is shuffled (calibration rows)")
-    fig.tight_layout(); path=dest/"chicago_feature_groups.png"; fig.savefig(path,dpi=200); plt.close(fig); return path
+    ax.set_title(title or "How much the error grows when a feature group is shuffled (validation rows)")
+    fig.tight_layout(); path=dest/filename; fig.savefig(path,dpi=200); plt.close(fig); return path
 
 
 def plot_predicted_vs_actual(actual, predicted, output_dir=None):

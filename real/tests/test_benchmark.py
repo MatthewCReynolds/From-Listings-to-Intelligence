@@ -47,6 +47,8 @@ def scoring_fixture(tmp_path, monkeypatch):
     test.to_csv(tmp_path / benchmark.TEST_FILE, index=False)
     pd.DataFrame({"listing_id": ["a", "b"], "comp_baseline": [100, 200]}).to_csv(
         tmp_path / benchmark.COMPS_FILE, index=False)
+    pd.DataFrame({"listing_id": ["v1", "v2"], "rent_amount": [100, 200],
+                  "bedrooms": [0, 1]}).to_csv(tmp_path / benchmark.CAL_FILE, index=False)
     return test
 
 
@@ -76,3 +78,18 @@ def test_score_metrics_partial_comps_and_replace(tmp_path, monkeypatch):
     assert len(board) == 1 and board.iloc[0].notes == "updated"
     partial = benchmark.score(pred.iloc[:1], "comps partial", allow_partial=True)
     assert partial["n_scored"] == 1 and partial["coverage"] == pytest.approx(100 / 3)
+
+
+def test_score_validation_metadata_and_ids(tmp_path, monkeypatch):
+    scoring_fixture(tmp_path, monkeypatch)
+    pred = pd.DataFrame({"listing_id": ["a", "b", "c"], "predicted_rent": [100, 200, 300]})
+    val = pd.DataFrame({"listing_id": ["v1", "v2"], "predicted_rent": [110, 180]})
+    row = benchmark.score(pred, "validated", family="family", variables="34 variables",
+                          comps="yes", val_predictions=val)
+    assert row["val_mdape"] == pytest.approx(10)
+    board = pd.read_csv(tmp_path / "leaderboard.csv")
+    assert not board.columns.str.contains("owner").any()
+    assert board.loc[0, ["family", "variables", "comps"]].tolist() == ["family", "34 variables", "yes"]
+    assert (tmp_path / "validation" / "validated.csv").exists()
+    with pytest.raises(ValueError, match="not validation"):
+        benchmark.score(pred, "unknown cal", val_predictions=val.assign(listing_id=["v1", "alien"]))

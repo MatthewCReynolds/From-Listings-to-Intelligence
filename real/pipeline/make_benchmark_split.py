@@ -13,7 +13,7 @@ from libs.benchmark import (BENCH, BUILDINGS_FILE, CAL_FILE, CUTOFF, COMPS_FILE,
                            assign_buildings, score, split_rows)
 from libs.comps import CompFinder, building_profiles, comp_estimates, floorplan_evidence
 from libs.listing_features import build_features
-from libs.market_rent import add_created, model_features, prepare_X, train_model
+from libs.market_rent import add_created
 from libs.paths import OUTPUTS, PROCESSED
 
 LOOKBACK_MONTHS = 12
@@ -43,23 +43,6 @@ def main():
           f"{int(buildings['split'].eq('cal').sum()):,}; test buildings: {int(buildings['split'].eq('test').sum()):,}")
     print(f"Test: {len(test):,} listings / {test.community_id.nunique():,} buildings; cal: {len(cal):,}")
 
-    features = model_features(SCORES)
-    model_cols = features["numbers"] + features["strings"]
-    keep = list(dict.fromkeys(["listing_id", "community_id", "community_name", "uru_id", "uru_type",
-        "latitude", "longitude", "year_built", "n_amenities", "bedrooms", "full_baths", "square_feet",
-        "rent_amount", "created", "creation_time", *model_cols,
-        *[c for c in df.columns if c.startswith("amenity__")]]))
-    df = df[[c for c in keep if c in df]].copy()
-    train = df.loc[labels.reindex(df.index).eq("train")].copy()
-    # Training and comp evidence are strictly pre-cutoff; no calibration or test rents enter fitting.
-    train = train[train.created.lt(CUTOFF)]
-    X_train, encoders = prepare_X(train, features, target=train.rent_amount)
-    model = train_model(X_train, train.rent_amount, SEED)
-    # Retrieve the exact feature rows by listing_id to preserve notebook 11's feature engineering.
-    test_features = test[["listing_id"]].merge(df, on="listing_id", how="left", validate="one_to_one")
-    prediction = model.predict(prepare_X(test_features, features, encoders)[0])
-    model_frame = pd.DataFrame({"listing_id": test.listing_id.to_numpy(), "predicted_rent": prediction})
-
     lookback_start = CUTOFF - pd.DateOffset(months=LOOKBACK_MONTHS)
     comp_pool = df[df.community_id.isin(buildings.loc[buildings.split.eq("train"), "community_id"])].copy()
     profiles = building_profiles(comp_pool, before=CUTOFF)
@@ -71,13 +54,16 @@ def main():
     comps_ref = comps[["comp_baseline"]].reset_index(names="listing_id").dropna()
     comps_ref.to_csv(BENCH / COMPS_FILE, index=False)
     comp_pred = comps_ref.rename(columns={"comp_baseline": "predicted_rent"})
-    blend = model_frame.merge(comps_ref, on="listing_id", how="left")
-    blend["predicted_rent"] = np.where(blend["comp_baseline"].notna(),
-                                        0.5 * (blend["predicted_rent"] + blend["comp_baseline"]),
-                                        blend["predicted_rent"])
-    score(model_frame, "Phase 1 gradient boosting (34 variables)", "Viviana")
     score(comp_pred, "Comps alone", allow_partial=True)
-    score(blend[["listing_id", "predicted_rent"]], "50/50 model and comps")
+    # 50/50 reference uses the no-comps Phase 1 predictions from notebook 13 when available.
+    phase1_path = BENCH / "predictions" / "gradient-boosting-phase-1-settings-34-variables-no-comps.csv"
+    if phase1_path.exists():
+        model_frame = pd.read_csv(phase1_path)
+        blend = model_frame.merge(comps_ref, on="listing_id", how="left")
+        blend["predicted_rent"] = np.where(blend["comp_baseline"].notna(),
+                                            0.5 * (blend["predicted_rent"] + blend["comp_baseline"]),
+                                            blend["predicted_rent"])
+        score(blend[["listing_id", "predicted_rent"]], "50/50 model and comps")
 
     full_path = PROCESSED / "chicago_prepared_full.csv"
     full_ids = set(pd.read_csv(full_path, usecols=["listing_id"], low_memory=False)["listing_id"])
@@ -111,7 +97,7 @@ mask = train_mask(df)
 test = load_test()
 # Fit and tune using df.loc[mask]; predict every test listing.
 predictions = ...  # DataFrame with listing_id and predicted_rent
-row = score(predictions, "My model", owner="Your name", notes="Settings")
+row = score(predictions, "My model", family="Other runs", notes="Settings")
 ```
 
 ## Use without our code
@@ -120,7 +106,7 @@ Read `chicago_split_buildings.csv`, join by `community_id`, and train on marked 
 
 ## Leaderboard columns
 
-`model` and `owner` identify the entry; `notes` records settings. `n_scored` and `coverage` show scored count and share of the full test. `mdape` is median absolute percentage error; `mae` and `rmse` are dollar errors; `r2` is coefficient of determination; `within_10` is the share within 10% error. `mdape_with_comps` evaluates the model on the subset with comp estimates. `mdape_0`, `mdape_1`, `mdape_2`, `mdape_3`, and `mdape_4plus` are MdAPE by bedroom count. `scored_at` is the scoring date. Percent metrics are expressed as percentages.
+`model`, `family`, `variables`, and `comps` identify the entry; `val_mdape` is validation MdAPE; `notes` records settings. `n_scored` and `coverage` show scored count and share of the full test. `mdape` is median absolute percentage error; `mae` and `rmse` are dollar errors; `r2` is coefficient of determination; `within_10` is the share within 10% error. `mdape_with_comps` evaluates the model on the subset with comp estimates. `mdape_0`, `mdape_1`, `mdape_2`, `mdape_3`, and `mdape_4plus` are MdAPE by bedroom count. `scored_at` is the scoring date. Percent metrics are expressed as percentages.
 
 ## Prepared data coverage
 
