@@ -16,5 +16,7 @@ requests
 shap
 # feedforward neural network, notebooks 10 and 12
 torch
+# hyperparameter search, notebook 08 (Optuna version)
+optuna
 # tests in real/tests
 pytest
