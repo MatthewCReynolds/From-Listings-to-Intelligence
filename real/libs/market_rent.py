@@ -1,4 +1,4 @@
-"""Model, 80% range and reasons for the Chicago market-rent table (notebook 08).
+"""Model, 80% range and reasons for the Chicago market-rent table (notebook 11).
 
 - **Model**: gradient boosting (`HistGradientBoostingRegressor`) on rent in dollars, with the
   variables marked `strict_keep` by variable scoring (`outputs/feature_selection/`). ZIP and city

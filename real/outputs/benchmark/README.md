@@ -3,7 +3,7 @@
 The test uses Chicago listings only. Buildings are assigned once with seed 42: sorted unique `community_id` values are shuffled, then split 60% train, 20% calibration, 20% test.
 Train rows are train buildings created before 2026-04-01. Calibration and test rows are their respective buildings created from 2026-04-01 through 2026-09-30.
 The test contains **6,048 listings in 1,831 buildings**; calibration contains 6,459 listings.
-There are 41,949 buildings total. Exactly the notebook 08 backtest date window is used.
+There are 41,949 buildings total. Exactly the notebook 11 backtest date window is used.
 
 ## Environment
 

@@ -12,5 +12,9 @@ jupyter
 ipykernel
 pyrosm
 requests
-# explanations ("reasons") for each market-rent estimate, notebook 08
+# explanations ("reasons") for each market-rent estimate, notebook 11
 shap
+# feedforward neural network, notebooks 10 and 12
+torch
+# tests in real/tests
+pytest

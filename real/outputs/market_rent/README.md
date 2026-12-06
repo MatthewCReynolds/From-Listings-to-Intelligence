@@ -1,6 +1,6 @@
 # Market rent output, Chicago
 
-Written by `notebooks/phase_01_market_rent/08_market_rent_output.ipynb`. `YYYY-MM` is the pricing
+Written by `notebooks/phase_01_market_rent/11_market_rent_output.ipynb`. `YYYY-MM` is the pricing
 month (`PRICING_MONTH` in the notebook). Everything used for a pricing month comes from listings
 created before it.
 

@@ -55,7 +55,7 @@ def main():
     train = train[train.created.lt(CUTOFF)]
     X_train, encoders = prepare_X(train, features, target=train.rent_amount)
     model = train_model(X_train, train.rent_amount, SEED)
-    # Retrieve the exact feature rows by listing_id to preserve notebook 08's feature engineering.
+    # Retrieve the exact feature rows by listing_id to preserve notebook 11's feature engineering.
     test_features = test[["listing_id"]].merge(df, on="listing_id", how="left", validate="one_to_one")
     prediction = model.predict(prepare_X(test_features, features, encoders)[0])
     model_frame = pd.DataFrame({"listing_id": test.listing_id.to_numpy(), "predicted_rent": prediction})
@@ -88,7 +88,7 @@ def main():
 The test uses Chicago listings only. Buildings are assigned once with seed 42: sorted unique `community_id` values are shuffled, then split 60% train, 20% calibration, 20% test.
 Train rows are train buildings created before 2026-04-01. Calibration and test rows are their respective buildings created from 2026-04-01 through 2026-09-30.
 The test contains **{len(test):,} listings in {test.community_id.nunique():,} buildings**; calibration contains {len(cal):,} listings.
-There are {len(buildings):,} buildings total. Exactly the notebook 08 backtest date window is used.
+There are {len(buildings):,} buildings total. Exactly the notebook 11 backtest date window is used.
 
 ## Environment
 

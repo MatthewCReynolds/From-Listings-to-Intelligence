@@ -1,6 +1,6 @@
 # Closing Phase 1 and scoping Phase 2 (Chicago)
 
-Written 2026-11-20 from notebook 08 (`notebooks/phase_01_market_rent/08_market_rent_output.ipynb`,
+Written 2026-11-20 from notebook 11 (`notebooks/phase_01_market_rent/11_market_rent_output.ipynb`,
 run on all 545,205 Chicago listings) and two checks on the raw Dwellsy data. Final presentation:
 week of Dec 5.
 
@@ -18,7 +18,7 @@ week of Dec 5.
   occupancy targets). With listings alone we can deliver the net effective rent (asking minus
   concessions) and a market-based price recommendation. Section 9 states the outcome.
 
-## 2. What notebook 08 produces
+## 2. What notebook 11 produces
 
 Files in `outputs/market_rent/` (column definitions in its `README.md`):
 
@@ -229,7 +229,7 @@ Each question has our current default, so the work can go on while we wait.
 
 | # | Task | Why | Effort |
 |---|---|---|---|
-| 1 | Settle section 6 with Accolade, then rerun notebook 08 | Most answers are parameters already in the notebook | 1 call + 2 min run |
+| 1 | Settle section 6 with Accolade, then rerun notebook 11 | Most answers are parameters already in the notebook | 1 call + 2 min run |
 | 2 | **Add the comps to the model as inputs** (plan step 1.3): the comps' price, their rent per sq ft, the evidence count and the average similarity | A quick test of a 50/50 mix of model and comps already lowers the error from 9.7% to 9.1%. Each training listing must get its comps only from other buildings and the 12 months before it, or the test is not honest. | 1 day |
 | 3 | Check the comps: precision at 10 against Accolade's comp sets (question 10), or a by-hand review of 10 buildings | Plan step 1.5 | ½ day |
 | 4 | Break the results down by edge case: new buildings (first listed in the last year), buildings with no year built, small vs large buildings, downtown vs the rest | Plan step 1.5 asks for it | ½ day |
