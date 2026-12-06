@@ -27,7 +27,7 @@ Run notebooks in order from `notebooks/phase_01_market_rent/`:
 9. `09_income_integration` adds ZIP median household income to the Combined feature set (297 variables).
 10. `10_feedforward_neural_network` trains a PyTorch neural network on the Combined set, with and without income, and tries weight decay, dropout and a smaller network.
 11. `11_market_rent_output` creates the Chicago market-rent table (one row per unit type, with range, comps, evidence count, reasons and model version), its evaluation on unseen buildings and the SHAP figures; see `outputs/market_rent/README.md`. It needs `outputs/feature_selection/chicago_variable_scores.csv` (from `pipeline/variable_scoring.py`) and `data/osm/chicago_pois.parquet`. About 2 minutes and 3.5 GB of memory on all Chicago listings.
-12. `12_model_comparison` scores every model family on the shared benchmark and writes `outputs/model_comparison/`. About 40 minutes the first time; later runs reuse cached predictions.
+12. `12_model_comparison` scores every model family on the shared benchmark, with and without comparable-set (comp) inputs, and explains the results: feature-group importance, errors by segment, predicted vs actual and example listings. Comp inputs come from `libs/comp_features.py` (six-month snapshots, train buildings only; cached in `data/processed/chicago_comp_features.parquet`, about 5 minutes to build). Writes `outputs/model_comparison/`. About 45 minutes the first time; later runs reuse cached predictions (about 5 minutes).
 
 **Two tests, not comparable.** Notebooks 05–10 hide **units** (GroupShuffleSplit by `uru_id`, seed 710): other
 units of the same building stay in training, so their errors are optimistic. Notebooks 11 and 12 hide

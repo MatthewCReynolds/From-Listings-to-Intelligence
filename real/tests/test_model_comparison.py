@@ -63,3 +63,51 @@ def test_blend_with_comps(monkeypatch, tmp_path):
     pd.DataFrame({"listing_id": ["a"], "comp_baseline": [1000]}).to_csv(tmp_path / mc.benchmark.COMPS_FILE, index=False)
     result = mc.blend_with_comps(pd.DataFrame({"listing_id": ["a", "b"], "predicted_rent": [1200, 1500]}))
     assert result.predicted_rent.tolist() == [1100, 1500]
+
+
+def test_comp_specs_and_predictor_callable(tmp_path):
+    data = tiny_data()
+    for col in mc.COMP_COLS:
+        data.frame[col] = 1.0
+    data.has_comps = True
+    specs = mc.model_specs(data, max_epochs=2, batch_size=8)
+    for name in ["Neural network 256-128-64 (297 features + comps)",
+                 "Gradient boosting, tuned (297 features + comps)"]:
+        spec = next(s for s in specs if s["name"] == name)
+        if spec["kind"] == "nn": spec["max_epochs"] = 2
+        else: spec["estimator"].set_params(max_iter=3, min_samples_leaf=2)
+        predictor = mc.fit_predictor(spec, data)
+        x = mc._model_frame(data, spec).iloc[np.flatnonzero(data.test.to_numpy())]
+        expected = predictor(x)
+        _, result = mc.run_model(spec, data, use_cache=False, output_dir=tmp_path)
+        assert np.allclose(expected, result.predicted_rent.to_numpy(), atol=1e-4)
+        assert (result.predicted_rent > 0).all()
+
+
+def test_grouped_permutation_importance_and_segments():
+    from libs.interpret import grouped_permutation_importance, segment_table
+    x = pd.DataFrame({"a": [1., 2., 3., 4.], "b": [4., 3., 2., 1.]})
+    y = np.array([1., 2., 3., 4.])
+    predict = lambda frame: frame.a.to_numpy()
+    importance = grouped_permutation_importance(predict, x, y, {"a": ["a"], "b": ["b"]}, n_repeats=8)
+    assert importance.set_index("group").loc["a", "mdape_increase_pp"] > 0
+    assert importance.set_index("group").loc["b", "mdape_increase_pp"] == 0
+    rows = pd.DataFrame({"rent_amount": [100., 100.], "bedrooms": [0, 1],
+                         "address_city": ["Chicago", "Evanston"], "address_state": ["IL", "IL"],
+                         "has_comps": [1, 0], "community_id": [1, 2], "uru_id": ["a", "b"]})
+    table = segment_table(rows, np.array([110., 90.]))
+    bedroom = table[table.segment.eq("bedrooms")]
+    assert bedroom.listings.sum() == 2
+    assert (bedroom.median_signed_error_pct.abs() == 10).all()
+    area = table[table.segment.eq("area")].set_index("value").listings
+    assert area.to_dict() == {"Chicago": 1, "Illinois suburbs": 1}
+
+
+def test_bootstrap_difference_sign_and_interval():
+    from libs.interpret import bootstrap_mdape_difference
+    y = np.full(40, 100.)
+    buildings = np.repeat(np.arange(10), 4)
+    better, worse = y * 1.05, y * 1.20
+    out = bootstrap_mdape_difference(y, better, worse, buildings, n_boot=50)
+    assert np.isclose(out["difference_pp"], -15)
+    assert out["low_pp"] <= out["difference_pp"] <= out["high_pp"]
